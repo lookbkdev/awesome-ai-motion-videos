@@ -5790,5 +5790,134 @@
     "text": "Oh my GOD Kimi K3.1 is Broken\n\nOne shot fully working 3D Train with speed slider, assembly / exploded views, wireframe and stat tracking\n\nWtf is going on with these Chinese models, this feels design wise similar to a GPT model but just has that something extra like Anthropic models on top",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2113217183153082368/img/hjbXXBupOmQg3fZb.jpg",
     "duration": 59.1
+  },
+  {
+    "id": "2125995984400654658",
+    "handle": "MengTo",
+    "name": "Meng To",
+    "url": "https://x.com/MengTo/status/2125995984400654658",
+    "date": "2026-11-26",
+    "title": "Endless three.js motorcycle ride with parallax and fisheye camera",
+    "titleZh": "三维无尽摩托骑行：视差与鱼眼镜头",
+    "category": "3d",
+    "models": [
+      "GPT-6.2 Astra"
+    ],
+    "text": "I built an endless three.js motorcycle ride with GPT-6.2 Astra. I used parallax and fisheye camera tricks to achieve this.\n\nUrl: https://threeui.com/cloud-pass\n\nSkills open-sourced:\nFisheye https://github.com/MengTo/Skills/tree/main/agent-skills/3d/scroll-fisheye-dolly-zoom\nParallax https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax\nParticles & sky https://github.com/MengTo/Skills/tree/main/agent-skills/3d/ride-particles-and-clouds\n\nInspiration: https://x.com/hi_personality/status/2123931908027646007",
+    "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2125995879584985088/pu/img/knS7gnxVoy4Z2R0F.jpg",
+    "duration": 40
+  },
+  {
+    "id": "2126132754849120655",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2126132754849120655",
+    "date": "2026-11-27",
+    "title": "Lumenwake: a full action RPG in one 802 kB HTML file",
+    "titleZh": "Lumenwake：单个 802 kB HTML 的完整动作 RPG",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Fable 5.2 made an entire action RPG in one 802 kB HTML. No asset files or runtime dependencies\n\nGo on missions through procedural worlds, fight mobs, and battle bosses to earn loot\n\nhttps://kevintngo.github.io/lumenwake/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126129633926262784/img/Mj1Fy1-2YUak7t3J.jpg",
+    "duration": 42.5
+  },
+  {
+    "id": "2125910807943037163",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2125910807943037163",
+    "date": "2026-11-26",
+    "title": "Model-made presentation with no creative direction",
+    "titleZh": "模型零创意指导自制的演示短片",
+    "category": "motion",
+    "models": [
+      "Opus 5.6"
+    ],
+    "text": "This model has god-tier taste , Opus Next / 5.6 made this with no creative direction\n\nwatch this presentation , i promise it's worth it , first experience like this ever",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125909866741121024/img/FJCDklnCJ-LbVfi5.jpg",
+    "duration": 490.9
+  },
+  {
+    "id": "2126381294569292123",
+    "handle": "noclipepe",
+    "name": "noclipepe",
+    "url": "https://x.com/noclipepe/status/2126381294569292123",
+    "date": "2026-11-27",
+    "title": "DeLorean built in Blender via Python: Opus 5.6 vs GPT-6.2 Astra",
+    "titleZh": "Blender Python 搭建 DeLorean：Opus 5.6 对比 GPT-6.2 Astra",
+    "category": "comparison",
+    "models": [
+      "Opus 5.6",
+      "GPT-6.2 Astra"
+    ],
+    "text": "Opus 5.6 vs GPT-6.2 Astra built a DeLorean in Blender\n\nNo 3D assets. Nobody touched Blender. Just Python\n\nOpus 5.6: 21 min, routing\nGPT-6.2 Astra: 11 min, $1.08\n\nHow it works:\n· the model writes a Python script, Blender runs it in the background\n· after every stage it renders a snapshot, checks it and fixes what's off\n· the right side of the video is exactly those snapshots\n\nFree template + prompt in the reply",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126378780633485313/img/Du1QAl5KyZN8QZjw.jpg",
+    "duration": 10
+  },
+  {
+    "id": "2126660672012394782",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2126660672012394782",
+    "date": "2026-11-28",
+    "title": "Byzantine city builder in Godot with every model made in code",
+    "titleZh": "Godot 拜占庭城市建造游戏，全部模型由代码生成",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "built a byzantine city builder with claude opus 5.5 + godot + suno...\n\nwith zero 3d model files...\n\nevery building, ship and person is made by claude in code, so the whole art style scales with the game. here's the workflow:\n\n- step 1: you: write the design. what to build, what citizens need, how the city grows\n- step 2: opus 5.5: build the core loop in godot: roads, housing, jobs, food, happiness\n- step 3: opus 5.5: model every building in code from simple parts: walls, roof tiles, columns, domes, awnings\n- step 4: opus 5.5: ships and citizens in code too, with the same colors and the same level of detail\n- step 5: godot: playtest each build, note what feels off, and hand the list back to opus\n- step 6: codex: paint the campaign map, the backgrounds and the event portraits\n- step 7: suno: the music. elevenlabs: some of the sound effects.\n- step 8: opus 5.5: script the trailer cameras, record the footage in godot, and cut picture and sound with ffmpeg \n\nif the models are code, keep one style rulebook: palette, roof pitch, wall thickness",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126660502503763968/img/q_PGuORrAuYvDpWU.jpg",
+    "duration": 108.9
+  },
+  {
+    "id": "2126435377409921507",
+    "handle": "ChrisGPT",
+    "name": "Chris",
+    "url": "https://x.com/ChrisGPT/status/2126435377409921507",
+    "date": "2026-11-27",
+    "title": "Blender game-console simulation where Claude simulates itself",
+    "titleZh": "Blender 游戏机模拟：Claude 在其中模拟自己",
+    "category": "3d",
+    "models": [
+      "Opus 5.6"
+    ],
+    "text": "Opus 5.6 / Opus (next) - Blender gaming simulation - \n\nI had Claude make a simulation of someone using Claude. And inside it, Claude makes a simulation of him.\n\nNone of it is computer use. Claude never clicked a button in Blender. It's all code. You know how everyone tests models by asking for an SVG? I think this is the next step of that.\n\nThe console has two other games on it before you get to Claude.\n\nThe first is Pip's Skyward Run, a platformer Claude made up from nothing. A little orange guy gets chased by a big purple monster named Gulp across a level that crumbles as he runs.\n\nThe second is Bahia Vista, my own seaplane game.\n\nThe third tile is Talk to Claude!",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126427880217292800/img/78SnbV6VJ_wEOWc_.jpg",
+    "duration": 60
+  },
+  {
+    "id": "2126263261515632967",
+    "handle": "AI_Screening",
+    "name": "Pranav Reddy",
+    "url": "https://x.com/AI_Screening/status/2126263261515632967",
+    "date": "2026-11-27",
+    "title": "Interactive four-stroke engine in three.js",
+    "titleZh": "three.js 交互式四冲程发动机",
+    "category": "interactive",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "Gemini 4 Neon build this interactive four stroke car engine in three.js\n\n>Converting chemical energy of fuel into rotational motion\n>It’s really impressive",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126263042510041088/img/D6g5uefxD_mVA97e.jpg",
+    "duration": 24.5
+  },
+  {
+    "id": "2126722712358060273",
+    "handle": "ItsmeAjayKV",
+    "name": "AJ",
+    "url": "https://x.com/ItsmeAjayKV/status/2126722712358060273",
+    "date": "2026-11-28",
+    "title": "Pixel-art stone abbey diorama with weather and day-night cycle",
+    "titleZh": "像素风石修道院微缩景观，含天气与昼夜循环",
+    "category": "3d",
+    "models": [
+      "GLM 5.4"
+    ],
+    "text": "Oh i'm having soo much fun with GLM 5.4 !\n\nDiorama + pixel art bringing a ruins of a small stone abbey to life. Full cozy feel.\n\nOne-shot, without vision, am surprised by how well the entire 3D is tracking, spatial awareness is really good !\n\nWhat'e even surprising is, it doesn't require that many tokens \n\nthink 16,345 · answer 20,574 · out 36,919\n\nThis is really efficient, considering the result am getting has different weather, full day night cycle !!\n\nMore coming up !",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126721970817642496/img/yG1b6Q0uBQzXje2I.jpg",
+    "duration": 66.6
   }
 ]

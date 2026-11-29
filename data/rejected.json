@@ -788,5 +788,20 @@
     "id": "2103152898708582551",
     "handle": "BuildFastWithAI",
     "reason": "tool/skill promo"
+  },
+  {
+    "id": "2126584490084700569",
+    "handle": "kevin_t_ngo",
+    "reason": "no model named"
+  },
+  {
+    "id": "2126123331065942229",
+    "handle": "apekshik",
+    "reason": "no model named, teaser only"
+  },
+  {
+    "id": "2126476348172698105",
+    "handle": "apekshik",
+    "reason": "no model named"
   }
 ]
