@@ -5919,5 +5919,121 @@
     "text": "Oh i'm having soo much fun with GLM 5.4 !\n\nDiorama + pixel art bringing a ruins of a small stone abbey to life. Full cozy feel.\n\nOne-shot, without vision, am surprised by how well the entire 3D is tracking, spatial awareness is really good !\n\nWhat'e even surprising is, it doesn't require that many tokens \n\nthink 16,345 · answer 20,574 · out 36,919\n\nThis is really efficient, considering the result am getting has different weather, full day night cycle !!\n\nMore coming up !",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126721970817642496/img/yG1b6Q0uBQzXje2I.jpg",
     "duration": 66.6
+  },
+  {
+    "id": "2126903994362761396",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2126903994362761396",
+    "date": "2026-11-29",
+    "title": "Sugar vs. Ants — a Plants-vs-Zombies-style tower defense game",
+    "titleZh": "《糖果大战蚂蚁》：类植物大战僵尸的塔防游戏",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "I asked Fable 5.2 to make Sugar vs. Ants, a tower defense game inspired by PvZ\n\nPlay here: https://kevintngo.github.io/sugar-vs-ants/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126903111528919040/img/6gL7wTrvU7kFdAmQ.jpg",
+    "duration": 38.6
+  },
+  {
+    "id": "2127167128587698549",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2127167128587698549",
+    "date": "2026-11-29",
+    "title": "GLSL shader visual effects for an action RPG",
+    "titleZh": "为动作 RPG 生成的 GLSL 着色器特效",
+    "category": "3d",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "I asked Fable 5.2 to use @gokayfem's GLSL studies to make visual effects for my action RPG.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127166342180884480/img/gMt6K0x1jCnCectO.jpg",
+    "duration": 30.1
+  },
+  {
+    "id": "2127073886365798767",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2127073886365798767",
+    "date": "2026-11-29",
+    "title": "Playable Three.js world with physics and bots, no 3D models",
+    "titleZh": "纯代码的 Three.js 可玩世界：物理与机器人",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5",
+      "Astra 6.2",
+      "Gemini Neon"
+    ],
+    "text": "Still think AI can't build anything playable??\n\n5 hours + just 8% of my Max plan for this Three.js demo right in my browser:\n\nOpus 5.5: core world, physics, and bot logic\nAstra 6.2 + Gemini Neon: coded some planes\n\nno Blender, no 3D models. pure code. and with all the Sonnet 5.6 and Opus 5.6 leaks... what are they gonna be able to cook next??",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127073650255757312/img/FQN6LOM-nNkZx9ui.jpg",
+    "duration": 27.9
+  },
+  {
+    "id": "2127165473104298276",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2127165473104298276",
+    "date": "2026-11-29",
+    "title": "A full 3D stadium built from scratch in Blender",
+    "titleZh": "在 Blender 中从零搭建的完整 3D 体育场",
+    "category": "3d",
+    "models": [
+      "Fable 5.2",
+      "Opus 5.5"
+    ],
+    "text": "It's not Opus 5.6.\nIt's not Sonnet 5.6.\nIt's just Fable 5.2 + Opus 5.5 in Blender\n\na simple prompt. 2 image references. 4 stages\n\na whole 3D stadium from scratch in just 1 hour. 754k output tokens. worth it?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127165068601184256/img/sGpRoAYKIPNY8dNg.jpg",
+    "duration": 41.5
+  },
+  {
+    "id": "2127074512587882844",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2127074512587882844",
+    "date": "2026-11-29",
+    "title": "Rainy cyberpunk harbor driving game in Three.js",
+    "titleZh": "Three.js 雨夜赛博朋克港口驾驶游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.2 Astra"
+    ],
+    "text": "build a cyberpunk driving game in three.js with gpt-6.2 astra + tripo...\n\na rainy harbor city at dusk\n\nthe trick is three skills that each own one part of the game. here's the workflow:\n\n- step 1: astra 6.2: load 3 skills: characters, cars, worlds\n- step 2: astra 6.2: the worlds skill builds the retro-futuristic harbor city from code\n- step 3: astra 6.2: the cars skill builds every car procedurally: body, lights, interior\n- step 4: image gen: each character on a flat grey background, in a strict a-pose\n- step 5: tripo: each picture into a textured 3d model\n- step 6: astra 6.2: rigs the characters in code and puts them in the game\n- step 7: three.js: rain, wet roads, dusk lighting, cockpit view\n- step 8: astra 6.2: the hud: speedometer, minimap, dispatcher messages, car and character select\n\nand the rule that saves the project... make 3d models only for what code can't do well (dev: Meng To)",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127074431608451072/img/w38K3D3VTkfW0DB1.jpg",
+    "duration": 34.7
+  },
+  {
+    "id": "2127009358349206001",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2127009358349206001",
+    "date": "2026-11-29",
+    "title": "Tropical beach cove with day-to-night cycle in the browser",
+    "titleZh": "浏览器里的热带海滩：昼夜切换与水面焦散",
+    "category": "3d",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "build a tropical beach in the browser with claude fable 5.2 + blender + three.js...\n\nmodel the hero pieces in blender and let three.js do the light\n\nhere's the workflow:\n\n- step 1: image gen: 2–3 references for the look: turquoise shallows, white sand, golden hour\n- step 2: blender + mcp: fable builds the island: sand dunes, rocks\n- step 3: blender: fable models the hero props: pier, hut, umbrella, lanterns\n- step 4: blender: 4–5 palm types with leaves that bend, exported as one glb\n- step 5: three.js: fable adds shallow water: color by depth, caustics, rocks visible underneath\n- step 6: three.js: palms scattered with InstancedMesh, swaying in the wind\n- step 7: three.js: day to night: sun becomes moon, lanterns glow, bloom on the lights\n- step 8: three.js: a slow drone camera path around the cove\n\ni like the night version. the same cove with moonlight and warm lanterns feels like a different place",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127009191017463808/img/Z12v1X2xpi3fO6UW.jpg",
+    "duration": 57.9
+  },
+  {
+    "id": "2126710563317146058",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2126710563317146058",
+    "date": "2026-11-28",
+    "title": "Voxel floating kingdom: Sonnet 5.6 vs Gemini 4 Neon, same prompt",
+    "titleZh": "体素浮空王国：Sonnet 5.6 对比 Gemini 4 Neon（同一提示词）",
+    "category": "comparison",
+    "models": [
+      "Sonnet 5.6",
+      "Gemini 4 Neon"
+    ],
+    "text": "Sonnet 5.6/Next vs Gemini 4 Neon\n\ngave both models the same prompt to build a massive voxel floating kingdom at the highest reasoning effort available.\n\n• neon (antigravity): 50 mins, ~4.65M tokens, ~$4.50\n\n• sonnet max (claude code): 1hr 20 mins, ~8.5M tokens, ~$7.20\n\nwe can all agree routed Sonnet did better here, though it felt slow almost like using Opus but the quality here is insane ngl \n\nare we getting Sonnet before Opus this time? it’s looking cracked already",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126709513822547968/img/heOT69eKinhnCA7H.jpg",
+    "duration": 58.4
   }
 ]

@@ -803,5 +803,20 @@
     "id": "2126476348172698105",
     "handle": "apekshik",
     "reason": "no model named"
+  },
+  {
+    "id": "2125773595288977575",
+    "handle": "xikhar",
+    "reason": "AAA demo leans on fal-generated assets, not mostly code"
+  },
+  {
+    "id": "2126708438008758615",
+    "handle": "rewind02",
+    "reason": "Unreal MMORPG built on generated Tripo models, not mostly code"
+  },
+  {
+    "id": "2126287147892175304",
+    "handle": "rewind02",
+    "reason": "Tripo-generated character, not mostly code"
   }
 ]
