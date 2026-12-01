@@ -6035,5 +6035,133 @@
     "text": "Sonnet 5.6/Next vs Gemini 4 Neon\n\ngave both models the same prompt to build a massive voxel floating kingdom at the highest reasoning effort available.\n\n• neon (antigravity): 50 mins, ~4.65M tokens, ~$4.50\n\n• sonnet max (claude code): 1hr 20 mins, ~8.5M tokens, ~$7.20\n\nwe can all agree routed Sonnet did better here, though it felt slow almost like using Opus but the quality here is insane ngl \n\nare we getting Sonnet before Opus this time? it’s looking cracked already",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126709513822547968/img/heOT69eKinhnCA7H.jpg",
     "duration": 58.4
+  },
+  {
+    "id": "2127443467651747840",
+    "handle": "xikhar",
+    "name": "Shikhar",
+    "url": "https://x.com/xikhar/status/2127443467651747840",
+    "date": "2026-11-30",
+    "title": "Procedural pixel metroidvania in WebGL2, no sprites or engine",
+    "titleZh": "纯 WebGL2 程序化像素类银河恶魔城：无引擎、无贴图",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "I made a pixel metroidvania using Fable 5.2 and fal MCP in a day.\n\nRuns in the browser. No game engine. No libraries. No sprites.\n\nEverything is procedural and rendered natively as pixels in real time using WebGL2.\n\nThis is the best time to be an indie dev.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127442640232943616/img/e5Lv7HsbH-hR6AlQ.jpg",
+    "duration": 45.5
+  },
+  {
+    "id": "2127480224874889592",
+    "handle": "KaladinOG",
+    "name": "ball-zee",
+    "url": "https://x.com/KaladinOG/status/2127480224874889592",
+    "date": "2026-11-30",
+    "title": "Surfable world inside an O'Neill cylinder in three.js + WebGPU",
+    "titleZh": "O'Neill 圆筒内可冲浪的世界（three.js + WebGPU）",
+    "category": "3d",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Been building a surfable world inside an O'Neill cylinder\n\nDesert, snow and meadows to explore so far, on a board or a jetpack (wait till the end)\n\nthree.js + WebGPU, built with Claude Fable 5.2 over the past few days",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127477128153178112/img/MkhWeE82g5HrN0Cj.jpg",
+    "duration": 66
+  },
+  {
+    "id": "2127167777077342463",
+    "handle": "gokayfem",
+    "name": "gokaygokay",
+    "url": "https://x.com/gokayfem/status/2127167777077342463",
+    "date": "2026-11-29",
+    "title": "Cloud palace and dragon drawn by math in a single GLSL file",
+    "titleZh": "单个 GLSL 文件里用数学公式画出的云宫与巨龙",
+    "category": "3d",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "Gemini Neon is crazy\n\nThis whole scene, including the dragon itself, is just mathematical formulas and all of it fits in a single GLSL file\n\nhttps://github.com/gokayfem/cloud-palace-dragon/blob/main/celestial_cloud_city.glsl",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127167339720273920/img/iwyBU0Hv4opDeNWe.jpg",
+    "duration": 30
+  },
+  {
+    "id": "2126972154621440211",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2126972154621440211",
+    "date": "2026-11-29",
+    "title": "Motion design from a custom C++ renderer the model wrote itself",
+    "titleZh": "模型自写 C++ 渲染器生成的动态设计短片",
+    "category": "motion",
+    "models": [
+      "Astra 6.2"
+    ],
+    "text": "Astra can make better motion design , if you let it make everything from scratch \n\n  build a custom engine completely on its own \n\nAs it is designed by astra so you will see yellow tint 😅\n\nWrote its own custom rendering engine from scratch. No Blender, no After Effects, no Three.js, no stock assets. It wrote a CUDA rasterizer first, hit a software-OpenGL fallback and shared GPU queue on the box, so it ported its own shader code into a custom C++ CPU renderer to draw all frames mathematically at 1080p30.\n\nexperiment by @Jimosax",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126971569847308288/img/r28hPAB726oNp_IR.jpg",
+    "duration": 20
+  },
+  {
+    "id": "2127385177739735436",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2127385177739735436",
+    "date": "2026-11-30",
+    "title": "Cars in three.js",
+    "titleZh": "three.js 中的汽车场景",
+    "category": "3d",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "Gemini Neon has been out for 2 weeks\n\nevery single day i get amazed by it , here is cars in @threejs",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127385091341266944/img/WbT4wBQ-rmM8FDE5.jpg",
+    "duration": 30
+  },
+  {
+    "id": "2127373350959792240",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2127373350959792240",
+    "date": "2026-11-30",
+    "title": "Real abandoned house rebuilt in Blender and Unreal Engine for a horror game",
+    "titleZh": "用 Blender 与虚幻引擎还原真实废弃老宅（恐怖游戏场景）",
+    "category": "3d",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "rebuild a real abandoned house in 3d with claude opus 5.5 + blender + unreal engine 5.9...\n\nit's now the setting for a horror game\n\nbuilding in layers against real photos. here's the workflow:\n\n- step 1: references: collect photos of the real house from every side, plus close-ups of the paint\n- step 2: blender + mcp: opus blocks out the shell to match the photos: walls, roof, porch\n- step 3: blender: lock a reference camera and compare against the photo after every round\n- step 4: blender: opus adds the details in layers: columns, balcony rails, gable carving, windows\n- step 5: blender: opus builds the peeling paint as a layered material: white paint over bare wood\n- step 6: blender: boards over the windows and wear on the edges, then export the house as fbx\n- step 7: unreal 5.9: connect opus with the unreal plugin and import the house\n- step 8: unreal 5.9: opus adds tall grass, pines, flowers and low sunlight through the trees\n- step 9: unreal 5.9: cinematic shots with slow pushes into the details\n\nand the rule that saves the project... ask for one detail per prompt (dev: Matt)",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127373251214974976/img/_fVZKA69xm2uyQAm.jpg",
+    "duration": 30
+  },
+  {
+    "id": "2127440116461535391",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2127440116461535391",
+    "date": "2026-11-30",
+    "title": "Short story of ants and a watermelon, every frame drawn in JavaScript",
+    "titleZh": "蚂蚁与西瓜的短故事：每一帧都由 JavaScript 绘制",
+    "category": "motion",
+    "models": [
+      "Claude"
+    ],
+    "text": "A short story about ants and a watermelon.\n\nEvery frame drawn with JavaScript by Claude.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127439147417927682/img/DdkuX8Vbey8olCm_.jpg",
+    "duration": 29.3
+  },
+  {
+    "id": "2126661505106227425",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2126661505106227425",
+    "date": "2026-11-28",
+    "title": "FPS weapon animation recreated in Blender from a single reference video",
+    "titleZh": "仅凭一段参考视频在 Blender 中还原 FPS 持枪动画",
+    "category": "motion",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "No way Fable 5.2 just solved 3D FPS animations\n\nit recreated this whole animation in Blender just from 1 real video\n\ncost? ~3 hours and 7% of my Max plan\n\nno downloaded animations, no special 3D skills, only my previous Opus 5.5 work notes\n\nwhat model is even close?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126661241619836928/img/SjLtkSmi9ngSnuFI.jpg",
+    "duration": 17.5
   }
 ]
