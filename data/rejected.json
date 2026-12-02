@@ -828,5 +828,35 @@
     "id": "2127465302636302590",
     "handle": "OdinLovis",
     "reason": "No model named, event promo for a fal map"
+  },
+  {
+    "id": "2127593138164490278",
+    "handle": "luckeyfaraday",
+    "reason": "No model or method named in the post"
+  },
+  {
+    "id": "2127433355348091259",
+    "handle": "luckeyfaraday",
+    "reason": "No text, no model named"
+  },
+  {
+    "id": "2127531817922445444",
+    "handle": "luckeyfaraday",
+    "reason": "Ad for a shopping tool"
+  },
+  {
+    "id": "2125689078662267285",
+    "handle": "marcthecreatorr",
+    "reason": "Images only, no video or GIF"
+  },
+  {
+    "id": "2125592100674605095",
+    "handle": "marcthecreatorr",
+    "reason": "No model or method named, a leaderboard fix"
+  },
+  {
+    "id": "2127508006447493484",
+    "handle": "kevin_t_ngo",
+    "reason": "Music video mostly from video generation models, not code"
   }
 ]
