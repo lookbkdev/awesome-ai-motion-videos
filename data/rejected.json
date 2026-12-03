@@ -858,5 +858,50 @@
     "id": "2127508006447493484",
     "handle": "kevin_t_ngo",
     "reason": "Music video mostly from video generation models, not code"
+  },
+  {
+    "id": "2128186995012698488",
+    "handle": "rewind02",
+    "reason": "4s clip, character built via image-to-3D MCP, not mostly code"
+  },
+  {
+    "id": "2127801225836130765",
+    "handle": "kevin_t_ngo",
+    "reason": "no code or engine stated in post"
+  },
+  {
+    "id": "2127884334778691599",
+    "handle": "mattworkman",
+    "reason": "Unreal game demo with CAD asset, code driven build not stated"
+  },
+  {
+    "id": "2128257343423230187",
+    "handle": "apekshik",
+    "reason": "no AI model named"
+  },
+  {
+    "id": "2128184672052293658",
+    "handle": "apekshik",
+    "reason": "no AI model named"
+  },
+  {
+    "id": "2128153123193495954",
+    "handle": "LexnLin",
+    "reason": "no code or method stated"
+  },
+  {
+    "id": "2127886539103609325",
+    "handle": "xikhar",
+    "reason": "AI-made explainer video, not the game itself; creator already capped"
+  },
+  {
+    "id": "2128168606664159649",
+    "handle": "basakzsy",
+    "reason": "workflow breakdown of an already listed scene"
+  },
+  {
+    "id": "2128136284078268712",
+    "handle": "ItsmeAjayKV",
+    "reason": "model not named clearly, code method not stated"
   }
 ]

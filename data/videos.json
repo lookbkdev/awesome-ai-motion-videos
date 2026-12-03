@@ -6263,5 +6263,118 @@
     "duration": 34.7,
     "prompt": "PROMPT\n\nBuild the rifle and scene from the attached reference image in Blender through the Blender MCP. The image defines shapes, proportions, colours and mood; match it closely. Work in small Python steps.\n\nGROUND RULES\n- Check the Blender version first and adapt API names to it. Set the engine to Eevee and the viewport to Rendered straight away and work that way throughout. Switch to Cycles only for texture bakes, then straight back.\n- All materials are procedural node setups. No downloaded or AI-generated textures; the only external file is the HDRI.\n- No camera, render or output setup. I record the viewport myself.\n- Target a mid-range PC: no volumetrics, displacement, dense foliage or heavy particle systems.\n- The Rendered viewport must be stable in playback. It only gets about one sample per frame while things move, so anything stochastic flickers: avoid jittered soft shadows, dithered/hashed transparency, screen-space ray tracing and DOF. Use Blended transparency for the fake effects, at most two shadow-casting lights, and light probes for reflections.\n- Don't over-verify. Take a viewport screenshot at three points only: model done, materials done, final scene.\n\nRIFLE (real scale, about 1.25 m long, bolt-action chassis precision rifle; separate parts under one root empty; real bevels on every hard edge so highlights and the curvature bake work)\n- Muzzle brake: ~8 cm, dark steel, side ports, lock collar behind it.\n- Barrel: heavy straight contour, ~45 cm exposed ahead of the forend; the middle ~18 cm is bound in olive cloth tape with paracord criss-crossed over it.\n- Forend/chassis: boxy octagonal aluminium with oblong lightening slots and hex bolt heads; a full-length Picatinny rail on top continues over the receiver.\n- Bipod: clamped at the front of the forend, two splayed telescoping legs ~25 cm with notched inner tubes and flat pad feet.\n- Vertical foregrip: under the forend, ~11 cm ribbed cylinder with a slightly flared base, well ahead of the magazine.\n- Receiver: slab-sided box with ejection port, bolt handle with round knob on the right, a small olive webbing pouch strapped to the left side.\n- Magazine: large straight box (~10 x 12 cm) with stamped ribs, just ahead of the trigger guard. Curved trigger; pistol grip wrapped in olive cloth tape.\n- Stock: skeletonised, triangular truss cutouts, hinge at the receiver, padded adjustable cheek riser, thick black rubber butt pad on an adjustable plate.\n- Sling and cord: olive webbing sling (~2.5 cm wide) fixed at the front and rear of the stock, hanging in a loose loop down to the stone, with metal tri-glide and ring. Two or three braided paracord lanyards knotted through the stock cutouts, hanging ~15 cm, one ending in a small steel ring.\n- Scope: ~41 cm long, large objective bell (~56 mm), eyepiece with knurled zoom ring, elevation, windage and side-focus turrets, two rings on a one-piece mount, dark coated lenses.\n- Red dot: micro reflex sight on a small mount on top of the scope above the turret saddle, boxy hood, teal-green coated lens.\n- Pose: level, standing on the bipod, rear unsupported as in the reference.\n\nCAMO AND TEXTURES (the top priority)\n- Woodland blotches in four colours: olive (~#5B5E3C, dominant), dark green (~#2A3524), earth brown (~#4A3728), near-black (~#141512, least). Rounded, lobed, interlocking shapes 3–7 cm across, crisp edges with a millimetre of spray feather.\n- Drive the pattern from Object coordinates referenced to one empty parented to the rifle root, so every painted part (chassis, barrel, scope, magazine, bipod, stock, cheek riser) shares one 3D pattern that flows across part boundaries and stays fixed on the rifle as it rotates.\n- UV unwrap into 2–3 texture sets, then bake a curvature (convex edge) mask and an AO/cavity mask in Cycles. Use them to place wear where it really happens:\n  - Edges and corners: chipped paint, broken up by noise, showing a dark undercoat rim and bare metal in the core (metallic, lower roughness), with a small bump step for paint thickness.\n  - Flats: fine scratches in several directions, mostly along the rifle's length; most only lighten the paint, a few cut to metal. Heavier rubbing where hands and gear touch.\n  - Crevices: dark oily grime from the AO mask, lighter dusty earth in recesses and on upward faces, mud on the bipod feet and magazine base, faint water streaks.\n  - Everywhere: large-scale tonal and hue drift in the paint, fine mottling, slight orange-peel bump, roughness varying from matte to satin with a few greasy smoother patches.\n- Layer every mask at several scales so the surface reads rich and dense up close, never as flat colour.\n- Other materials: woven bump for cloth tape and webbing, braided paracord, matte rubber, black-oxide bolts, bare steel with carbon fouling on the muzzle brake.\n- Final step: bake each set to 4K base colour, normal, and one packed mask texture (AO, roughness, metallic; bake non-standard channels through Emission), then swap in simple image-based materials. Do the same at 2K for the pedestal.\n\nSCENE (must hold up from every angle; I orbit the camera)\n- Pedestal: dark stone disc ~1.3 m wide, ~0.18 m tall, irregular chiselled rim modelled into the mesh. Wet top with glossy puddle patches broken by rougher areas, moss growing from the rim and cracks (masked by the bakes), and a thin recessed LED strip around the base, warm gold, emissive.\n- LED lighting: a few weak shadowless warm point lights around the base plus a soft additive halo on the ground. Don't rely on bloom.\n- Ground: ~30 m gently uneven disc of dark wet soil, needles and moss, detailed within ~4 m of the pedestal, simple beyond.\n- Leaves: 3–4 low-poly, slightly curled maple-style leaves in wet autumn browns and oranges; 150–300 scattered near the pedestal, a dozen on the stone.\n- Mid distance: 40–60 simple tapered trunks between ~8 and 25 m with irregular gaps, low-poly spruce silhouettes (stacked irregular cones) between and behind them, and a few sparse spruce boughs overhead at 4–6 m. Near-black, cheap materials.\n- Fake fog: fade the trees to a warm dark fog colour by distance from the scene centre in their shaders, plus a few large soft Blended mist shells. Nothing camera-facing.\n- God rays: nested cone shells fanning down from a point high above the pedestal, additive emission with streaky noise, faded at the top, bottom and grazing angles so no edges show. They cast no shadows.\n- Dust: 200–400 tiny emissive specks instanced with Geometry Nodes inside the rays, drifting slowly.\n- Lights: one warm golden key from high above and slightly behind, matching the rays (the main shadow caster), and a dim cool shadowless fill.\n- World: E:\\HDRI\\Forest\\misty_pines_2k.exr. Make a blurred copy in Python (leave the original untouched) for the visible background, darken it heavily and grade it warm. Keep its lighting strength low so the scene lights do the work and the forest reads dark and moody.\n\nANIMATION\n- Parent the rifle, the stone disc and the leaves on it to one turntable empty: 360° about Z, linear, keys at frames 1 and 481, timeline 1–480 at 24 fps. Everything else stays still.\n- Any drift in rays, mist or dust must repeat exactly over those 480 frames.\n\nFINISH\nSave the .blend to \"FOLDER NAME\" with baked images packed, leave Eevee active and the viewport Rendered, then send one final viewport screenshot and a short summary.",
     "promptUrl": "https://x.com/maxt3chno/status/2127734343825051712"
+  },
+  {
+    "id": "2128263478398095670",
+    "handle": "xikhar",
+    "name": "Shikhar",
+    "url": "https://x.com/xikhar/status/2128263478398095670",
+    "date": "2026-12-02",
+    "title": "221B Baker Street as a papercraft three.js scene",
+    "titleZh": "贝克街 221B：three.js 纸艺风格场景",
+    "category": "3d",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "221B Baker Street\n\nMade using Gemini 4 Neon + three.js + papercraft\n\ntry the skill: npx skills add xikhar/papercraft",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128262311387467776/img/4IIm4FXb_gy0Q2Jx.jpg",
+    "duration": 23.4
+  },
+  {
+    "id": "2127839456808071490",
+    "handle": "LOOKMOM",
+    "name": "lookmom",
+    "url": "https://x.com/LOOKMOM/status/2127839456808071490",
+    "date": "2026-12-01",
+    "title": "Chrome dino remix across two browser windows, with 10 ASCII worlds and live audio",
+    "titleZh": "双浏览器窗口联动的 Chrome 恐龙混搭：10 个 ASCII 世界与实时配乐",
+    "category": "interactive",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "gemini4 neon is insane, it codes up a storm— literally.\nit made a chrome dino remix playing two web browser windows, dino try to break out and save its source code.\n\n10 ascii worlds, 10 bosses, a live audio soundtrack — all vanilla js, canvas 2d, and webgl2.\n\nfuntimes!",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127836014186262528/img/gk_TSskZsfLm0Yo4.jpg",
+    "duration": 33.1
+  },
+  {
+    "id": "2128095336522477593",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2128095336522477593",
+    "date": "2026-12-02",
+    "title": "18-second flying-car VFX shot, every part modelled in Blender Python",
+    "titleZh": "18 秒飞行汽车特效镜头：每个部件都由 Blender Python 建模",
+    "category": "3d",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "make an 18-second flying-car vfx shot with claude fable 5.2 + blender..\n\nevery part is real geometry written in python\n\nfable writes blender python for everything, and test scripts check its work. here's the workflow:\n\n- step 1: references: collect 8 pictures of your vehicle design from different angles\n- step 2: fable 5.2: model the car part by part in blender python, with no generated mesh\n- step 3: fable 5.2: a subagent reads hard-surface guides, then the model gets 3 bevel sizes and 4mm panel gaps\n- step 4: image gen: 10 design sheets of the cabin controls, and fable models them by script\n- step 5: fable 5.2: test scripts sweep the doors and sticks for clipping and check nothing pokes through the glass\n- step 6: fable 5.2: a python street kit (wall bays, fire escapes, pipes, signs, cables) that builds the sets\n- step 7: fable 5.2: animate the lift-off and iterate on the move (it took 4 versions)\n- step 8: houdini 22: sparse pyro for the jets, with 1,400 bits of paper and grit\n- step 9: blender cycles: build the picture in layers (light, jets, smoke, heat shimmer, flare), render on cloud gpus\n- step 10: ffmpeg: mix 7 layers of public-domain sound\n\nand the rule that saves the project... write test scripts, not just models",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128095184588042240/img/3LEVSsIhy8yIV4d9.jpg",
+    "duration": 21.5
+  },
+  {
+    "id": "2128135698494402731",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2128135698494402731",
+    "date": "2026-12-02",
+    "title": "Tandem bike SVG in Ghibli style: Ergo 1.0 vs DeepSeek V4 Flash",
+    "titleZh": "吉卜力风双人自行车 SVG：Ergo 1.0 对比 DeepSeek V4 Flash",
+    "category": "comparison",
+    "models": [
+      "Ergo 1.0",
+      "DeepSeek V4 Flash 1017"
+    ],
+    "text": "Ergo 1.0 vs Deepseek V4 Flash 1017 (Tandem SVG Ride) \n\ngave both models the same prompt to draw an SVG of a girl and her cat on joined bikes in ghibli style on max reasoning.  \n\n• deepseek took 67 mins, ~474k tokens and cost $0.57\n• ergo 1.0 took 14 mins and spent ~170k tokens (free credits) \n\ni’m used to open models taking forever on simple tasks, so this was a nice surprise. definitely want to run more heavy tests with it.\n\nwhich model did it better?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128135540243329024/img/xlMnhv_2tF4UtHPA.jpg",
+    "duration": 25
+  },
+  {
+    "id": "2128132311434863037",
+    "handle": "basakzsy",
+    "name": "basak",
+    "url": "https://x.com/basakzsy/status/2128132311434863037",
+    "date": "2026-12-02",
+    "title": "A motherboard that plays its own song, three.js and GLSL",
+    "titleZh": "会自己演奏的主板：three.js 与 GLSL 音乐可视化",
+    "category": "motion",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "a motherboard that plays its own song\n\ntrack generated on fal, turned into MIDI with Fable 5.2\nthree.js + GLSL from @gokayfem's shader skill\nmachine-noise palette inspired by PSU hum, disk seeks and modems\neach note lights its chip, every beat pumps light down the traces",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128131735342755840/img/i0g6tXxTAwLc9gDF.jpg",
+    "duration": 389.4
+  },
+  {
+    "id": "2127470136512954771",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2127470136512954771",
+    "date": "2026-11-30",
+    "title": "Blender-built scene from a single model run",
+    "titleZh": "模型驱动 Blender 搭出的场景短片",
+    "category": "3d",
+    "models": [
+      "Opus 5.6/Next"
+    ],
+    "text": "Opus 5.6/Next, using Blender. \n\nIt's over for video/image gen models.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127469183629987841/img/iMdeUVaiTYK1hYuL.jpg",
+    "duration": 21.2
+  },
+  {
+    "id": "2128064917626642811",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2128064917626642811",
+    "date": "2026-12-02",
+    "title": "A good-looking three.js game built by Sonnet",
+    "titleZh": "Sonnet 用 three.js 做出的精致小游戏",
+    "category": "interactive",
+    "models": [
+      "Sonnet"
+    ],
+    "text": "Sonnet + @threejs\n\nThis is how good AI has gotten. With Three.js, it can cook up a game this beautiful.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128062284090277888/img/WQjsc0gkaOmYHbFt.jpg",
+    "duration": 59
   }
 ]
