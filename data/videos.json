@@ -6376,5 +6376,136 @@
     "text": "Sonnet + @threejs\n\nThis is how good AI has gotten. With Three.js, it can cook up a game this beautiful.",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128062284090277888/img/WQjsc0gkaOmYHbFt.jpg",
     "duration": 59
+  },
+  {
+    "id": "2128541614973043103",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2128541614973043103",
+    "date": "2026-12-03",
+    "title": "Same prompt, MiniMax M4 vs Opus 5.5 at max reasoning",
+    "titleZh": "同一提示词：MiniMax M4 对比 Opus 5.5（最高推理档）",
+    "category": "comparison",
+    "models": [
+      "MiniMax M4",
+      "Opus 5.5"
+    ],
+    "text": "Minimax M4 vs Opus 5.5 \n\nthis is both models on the exact same prompt with their highest reasoning effort available. \n\n• minimax: 73 minutes, 18M tokens, $2 in API cost  \n• opus: 1hr 40 mins, 30M tokens and estimated ~$15 \n\nminimax cooked with m4, it’s clearly a big jump from their previous model and looks great at 3D and frontend design.  \n\nOpus 5.5 is still a pretty tough model but which one do you prefer here?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128541490372603904/img/m60THgI6Jn_LHCHe.jpg",
+    "duration": 44.5
+  },
+  {
+    "id": "2128465701849424260",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2128465701849424260",
+    "date": "2026-12-03",
+    "title": "3D Christmas cutaway dollhouse in three.js: Gemini 4 Helium vs Sonnet 5.5",
+    "titleZh": "three.js 圣诞剖面玩具屋：Gemini 4 Helium 对比 Sonnet 5.5",
+    "category": "comparison",
+    "models": [
+      "Gemini 4 Helium",
+      "Sonnet 5.5"
+    ],
+    "text": "Gemini 4 helium >> Sonnet 5.5 \n\ngoogle still has a recent checkpoint stealth testing on arena under “gemini-4-carbon-high”, supposedly Helium. \n\ntested both models to build a 3D christmas cutaway dollhouse in three.js and the gap looks kinda wide \n\nSonnet (xhigh) took 68 minutes and spent 314k tokens worth ~$7.03 while Helium built the whole thing in ~15 minutes. \n\nthis is a lot for a model that’s expected to be Flash Lite 👀",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128463630404341761/img/Ko8NchEq6PbAFzti.jpg",
+    "duration": 54
+  },
+  {
+    "id": "2128454768230027744",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2128454768230027744",
+    "date": "2026-12-03",
+    "title": "Empty night commuter train interior modelled in Blender over MCP",
+    "titleZh": "通过 MCP 在 Blender 中建模的深夜空荡通勤列车车厢",
+    "category": "3d",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "build a night train interior in blender + claude opus 5.5 over blender mcp...\n\nan empty commuter car late at night\n\nmodeling one section of the car, then repeating it. here's the workflow:\n\n- step 1: references: photos of a real local train line: seats, doors, straps, lighting\n- step 2: blender + mcp: opus blocks out the car shell: floor, walls, curved ceiling, end door\n- step 3: blender: opus models one bay: doors, bench, poles, a window\n- step 4: blender: opus repeats the bay with an array modifier for the full car length\n- step 5: blender: details: hanging straps, mesh luggage racks, fluorescent tubes, ad panels\n- step 6: blender: materials matched to the photos: red fabric, beige panels, brushed steel, a glossy floor\n- step 7: blender: night outside: dark glass with small lit windows far away\n- step 8: blender: a wide-angle camera sweep from the doors along the bench to the end door\n- step 9: blender: render 240 frames at 1080p, 24fps\n\nand the rule that saves the project... a train car is one section repeated. get one bay perfect, and the array does the rest",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128454519612702720/img/bPuVEf6-TUNrVhNh.jpg",
+    "duration": 10.1
+  },
+  {
+    "id": "2128498166370640155",
+    "handle": "rewind02",
+    "name": "rewind",
+    "url": "https://x.com/rewind02/status/2128498166370640155",
+    "date": "2026-12-03",
+    "title": "Playable 3D city driving game in the browser built with Step 5",
+    "titleZh": "用 Step 5 做的浏览器 3D 城市驾驶游戏",
+    "category": "interactive",
+    "models": [
+      "Step 5"
+    ],
+    "text": "i built a full 3D driving game with Step 5..\n\nit runs directly in the browser\n\nhere's how:\n\n- step 1: qoder: switch the model to Step 5\n- step 2: Step 5: one detailed prompt covering the city layout, car handling, checkpoints, traffic and the hud\n- step 3: Step 5: an acceptance checklist at the end of the prompt, so it tests the game itself before handing it in\n- step 4: Step 5: improve the road geometry, architecture, lighting and vehicle details, then fix the camera and rendering issues\n- step 5: browser: play it, note what feels off, repeat\n\ntotal recorded API cost: $8.51\n\nStep 5 was codenamed HungerG during anonymous testing. it's open source and built for coding and real work",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128498021310631936/img/wEydhK0Ql7krulA8.jpg",
+    "duration": 73.9
+  },
+  {
+    "id": "2128568813692305624",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2128568813692305624",
+    "date": "2026-12-03",
+    "title": "Blender-code owl chick vs Seedance 2.5 on the same prompt",
+    "titleZh": "同一提示词：Blender 代码生成的猫头鹰雏鸟 对比 Seedance 2.5",
+    "category": "comparison",
+    "models": [
+      "Claude Opus",
+      "Seedance 2.5"
+    ],
+    "text": "AI video companies are scared of how fast LLMs are getting at video with code. so now they're making their models super cheap\n\nSeedance 2.5 vs Claude Opus writing code for Blender on Same Prompt\n\nwatch the bottom chick \n• close-up: black cap, hooked beak\n• later: cap gone, beak shrinks\n• last shot: owl ears\na video model gives you a video that can not be recreated or edited\n\nthe top chick can't change. it's one 3D model\n\nwhy code wins:\n• same character every frame\n• want a change? edit one number, not reroll and pray\n• you keep the whole world for sequels and games",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128568543042293760/img/nBxYPxFey9FQxxRX.jpg",
+    "duration": 21.2
+  },
+  {
+    "id": "2128361732221599880",
+    "handle": "chetaslua",
+    "name": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2128361732221599880",
+    "date": "2026-12-03",
+    "title": "Pure code + Blender film, rendered on an H200",
+    "titleZh": "纯代码 + Blender 影片，在 H200 上渲染",
+    "category": "motion",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "Opus 5.5 (old edition, no grey routing)\n\nPure code + Blender. I rendered it on an NVIDIA H200 using Higgsfield's GPU service.\n\nWith good GPUs and upcoming Claude models, we're entering an era where code-to-video and code-to-image are genuine options, not just demos.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128360541391630336/img/RFNhsBY4SRkAyPip.jpg",
+    "duration": 66
+  },
+  {
+    "id": "2128653127729762324",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2128653127729762324",
+    "date": "2026-12-04",
+    "title": "52-second animation drawn frame by frame in code",
+    "titleZh": "52 秒动画，每一帧都由代码绘制",
+    "category": "motion",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Claude Fable 5.2 drew every frame of this animation with code",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128652631245832192/img/FSJeifU216SrMtKy.jpg",
+    "duration": 52
+  },
+  {
+    "id": "2128635889945624987",
+    "handle": "ItsmeAjayKV",
+    "name": "AJ",
+    "url": "https://x.com/ItsmeAjayKV/status/2128635889945624987",
+    "date": "2026-12-03",
+    "title": "Explorable pagoda island with dragon-riding POV and day-night controls",
+    "titleZh": "可探索的宝塔岛：骑龙视角与昼夜切换",
+    "category": "interactive",
+    "models": [
+      "MiniMax M4"
+    ],
+    "text": "Mega pagoda island made by MiniMax-M4 !!\n\nIt's pagoda island with dragons and dragon pov (dragon riding) and day-night controls.\n\nSo far of all the models i have tested this, MiniMax M4 is now second to Fable 5.2. Dragons looks good, with big wings, and the pov is also nice, the entire island feels magical as well, which is what i was looking for.\n\nBest from any Chinese models yet.\n\nTook around a hour via mcode, more time than most. Model does take more time to think.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128635674966593537/img/n8oGzdQEu4A2Psf0.jpg",
+    "duration": 112.3
   }
 ]
