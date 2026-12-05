@@ -913,5 +913,25 @@
     "id": "2128315997975204037",
     "handle": "luckeyfaraday",
     "reason": "empty-text quote post about news, no AI-made piece"
+  },
+  {
+    "id": "2128659387103445054",
+    "handle": "xikhar",
+    "reason": "skill promo, creator names no model"
+  },
+  {
+    "id": "2128892335312314808",
+    "handle": "apekshik",
+    "reason": "desktop app launch, no model named"
+  },
+  {
+    "id": "2128536862524408160",
+    "handle": "basakzsy",
+    "reason": "shader experiment, no AI model named"
+  },
+  {
+    "id": "2128818942177120469",
+    "handle": "rewind02",
+    "reason": "repost of another developer's work (dev: xikhar)"
   }
 ]

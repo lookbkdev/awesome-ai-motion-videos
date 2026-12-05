@@ -6507,5 +6507,122 @@
     "text": "Mega pagoda island made by MiniMax-M4 !!\n\nIt's pagoda island with dragons and dragon pov (dragon riding) and day-night controls.\n\nSo far of all the models i have tested this, MiniMax M4 is now second to Fable 5.2. Dragons looks good, with big wings, and the pov is also nice, the entire island feels magical as well, which is what i was looking for.\n\nBest from any Chinese models yet.\n\nTook around a hour via mcode, more time than most. Model does take more time to think.",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128635674966593537/img/n8oGzdQEu4A2Psf0.jpg",
     "duration": 112.3
+  },
+  {
+    "id": "2128697574857339029",
+    "handle": "gavinpurcell",
+    "name": "Gavin Purcell",
+    "url": "https://x.com/gavinpurcell/status/2128697574857339029",
+    "date": "2026-12-04",
+    "title": "One-shot pixel-art animation in the browser from the pixelcore skill",
+    "titleZh": "用 pixelcore 技能一次生成的浏览器像素动画",
+    "category": "motion",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "this is a really cool pixel art skill. gave it to fig (my ai claude agent) and it dialed this up in opus 5.5!\n\nthis was one-shot and i'm sure i could drill down further but really cool to see what it can do out of the box",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128697372444332032/img/Kl1-qBASw_ZfYmfy.jpg",
+    "duration": 36
+  },
+  {
+    "id": "2128693276610097267",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2128693276610097267",
+    "date": "2026-12-04",
+    "title": "56-second pixel animation in plain JavaScript",
+    "titleZh": "纯 JavaScript 写成的 56 秒像素动画",
+    "category": "motion",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Fable 5.2 made this animation with plain JavaScript using @xikhar's pixelcore skill",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128691311440261120/img/L_uXaePLo7Em1B6H.jpg",
+    "duration": 56.4
+  },
+  {
+    "id": "2128501624524157120",
+    "handle": "egebese",
+    "name": "Ege Beşe",
+    "url": "https://x.com/egebese/status/2128501624524157120",
+    "date": "2026-12-03",
+    "title": "Real-time video relighting with movable light sources",
+    "titleZh": "可实时移动光源的视频重打光工具",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2",
+      "Gemini 4 Neon",
+      "Opus 5.5"
+    ],
+    "text": "what if you could relight a video in real time without regenerating a single frame?\n\ni built exactly that with the help of fable 5.2, gemini 4 neon and opus 5.5.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128500941712240640/img/kgIiqjCa1SDEGkU3.jpg",
+    "duration": 21.6
+  },
+  {
+    "id": "2128871448509096365",
+    "handle": "kuzma426703",
+    "name": "库兹AI",
+    "url": "https://x.com/kuzma426703/status/2128871448509096365",
+    "date": "2026-12-04",
+    "title": "Pixel game in plain JavaScript and WebGL2",
+    "titleZh": "纯 JavaScript + WebGL2 的像素游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.2 Astra"
+    ],
+    "text": "gpt6.2 astra made this game with plain JavaScript using @xikhar's pixelcore skill",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128871000096059392/img/fgEuCObNNHmMINxD.jpg",
+    "duration": 100
+  },
+  {
+    "id": "2128910637757825495",
+    "handle": "HerozaZhang",
+    "name": "Heroza Zhang",
+    "url": "https://x.com/HerozaZhang/status/2128910637757825495",
+    "date": "2026-12-04",
+    "title": "Papercraft tomb-raiding puzzle game that runs in the browser",
+    "titleZh": "浏览器里的纸艺风盗墓解谜游戏",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5",
+      "Fable 5.2"
+    ],
+    "text": "I built a story-driven tomb-raiding puzzle game in a day using Opus 5.5 and Fable 5.2.\n\nInspired by IP Old nine door. the art asset is all written by code, using the skill papercraft from @xikhar \n\nRuns entirely in browser.\n\nPlay it here⬇️\n\nhttps://netvibing.com/card/heroza/old-nine-door",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128910589389123584/img/xTWgQCHaaRQwXpCB.jpg",
+    "duration": 25.8
+  },
+  {
+    "id": "2128258573444501628",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2128258573444501628",
+    "date": "2026-12-02",
+    "title": "Three.js horror game demo with code-synthesized visuals and sound",
+    "titleZh": "Three.js 恐怖游戏 demo，画面和音效全由代码生成",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2",
+      "GPT-6.2 Astra"
+    ],
+    "text": "Deny it all you want, AI is coming for 3D and gamedev\n\nnot convinced? okay, look at this:\n\n- this entire horror game demo took just 4 hours\n- built 100% with Fable 5.2 + Astra 6.2\n- runs straight in my browser (Three.js + Vite)\n\nno assets, no Tripo, no ElevenLabs (which would make it even better)\n\neverything you see and hear in this video is pure code\n\nsure, a pro 3D dev still destroys this today\n\nbut pro video editors laughed at AI a year ago too, and now those same guys are selling \"Edit with Claude\" courses\n\nstill laughing? let's check back in 12 months",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128258304551895040/img/7qVJn4ojklLJqEm1.jpg",
+    "duration": 60.2
+  },
+  {
+    "id": "2128997037744005268",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2128997037744005268",
+    "date": "2026-12-04",
+    "title": "Playable 3D web mini-game built in a few hours",
+    "titleZh": "几小时做成的可玩 3D 网页小游戏",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2",
+      "GPT-6.2 Astra"
+    ],
+    "text": "So wait, any top LLM + an idea = a playable 3D web mini-game??\n\ntested that claim. spoiler: it's pretty much true\n\n3-4 hours with Fable 5.2 + Astra 6.2 and I got this:\n\nfast 1-min breakdown of the exact steps in the video, full gameplay at 0:53",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128996049465245696/img/9BOZ8T1WTJ7Vxl66.jpg",
+    "duration": 123.8
   }
 ]
