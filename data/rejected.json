@@ -933,5 +933,40 @@
     "id": "2128818942177120469",
     "handle": "rewind02",
     "reason": "repost of another developer's work (dev: xikhar)"
+  },
+  {
+    "id": "2122854206709051691",
+    "handle": "luckeyfaraday",
+    "reason": "complaint about the model, no showcase piece"
+  },
+  {
+    "id": "2123045457958191393",
+    "handle": "p_rabtsevich",
+    "reason": "10s shader tweak, low effort"
+  },
+  {
+    "id": "2120282133503820150",
+    "handle": "mattshumer_",
+    "reason": "hype post, no statement of how it was built"
+  },
+  {
+    "id": "2122797438326943962",
+    "handle": "ericmaskfr",
+    "reason": "hype post about a game prototype, no build detail"
+  },
+  {
+    "id": "2110036224320884998",
+    "handle": "everestchris6",
+    "reason": "ad for a client-acquisition service"
+  },
+  {
+    "id": "2103226548413182366",
+    "handle": "EricBuess",
+    "reason": "roundup of other people's work"
+  },
+  {
+    "id": "2105311836190978392",
+    "handle": "flxrnc",
+    "reason": "article link post, promotes a course-style lab"
   }
 ]

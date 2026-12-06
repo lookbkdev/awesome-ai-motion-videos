@@ -6624,5 +6624,137 @@
     "text": "So wait, any top LLM + an idea = a playable 3D web mini-game??\n\ntested that claim. spoiler: it's pretty much true\n\n3-4 hours with Fable 5.2 + Astra 6.2 and I got this:\n\nfast 1-min breakdown of the exact steps in the video, full gameplay at 0:53",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128996049465245696/img/9BOZ8T1WTJ7Vxl66.jpg",
     "duration": 123.8
+  },
+  {
+    "id": "2122755434758967623",
+    "handle": "pvncher",
+    "name": "eric provencher",
+    "url": "https://x.com/pvncher/status/2122755434758967623",
+    "date": "2026-11-17",
+    "title": "Image-guided WebGPU 3D demo running in the browser",
+    "titleZh": "参考图驱动的浏览器 WebGPU 3D 演示",
+    "category": "3d",
+    "models": [
+      "GPT-6.2 Astra"
+    ],
+    "text": "Had a fun time making this demo with GPT-6.2 Astra!\n\nThe model is ridiculously capable at making beautiful 3D graphics, and especially so with an image reference guiding it.\n\nBest part is this demo runs in your browser (on desktop! with WebGPU) link below 👇",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2122754609689071616/img/ljZcV5G3RLzA6Meo.jpg",
+    "duration": 49
+  },
+  {
+    "id": "2122862040326807696",
+    "handle": "dom_scholz",
+    "name": "Dominik Scholz",
+    "url": "https://x.com/dom_scholz/status/2122862040326807696",
+    "date": "2026-11-18",
+    "title": "Fable 5.2 vs GPT-6.2 Astra: same three.js scene, 242 KB vs 32.9 MB",
+    "titleZh": "Fable 5.2 对比 GPT-6.2 Astra：同一个 three.js 场景，242 KB 对 32.9 MB",
+    "category": "comparison",
+    "models": [
+      "Fable 5.2",
+      "GPT-6.2 Astra"
+    ],
+    "text": "Fable 5.2    vs.    GPT-6.2 Astra \n- 242 KB              - 32.9 MB 💀  \n\n5h 34m of compute each\n\n@threejs",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2122861874408480768/img/prL5E9fCcDjSUjFz.jpg",
+    "duration": 40
+  },
+  {
+    "id": "2124565795003105494",
+    "handle": "xikhar",
+    "name": "Shikhar",
+    "url": "https://x.com/xikhar/status/2124565795003105494",
+    "date": "2026-11-22",
+    "title": "Ocarina of Time as a papercraft scrolling animation in three.js",
+    "titleZh": "three.js 纸艺风《时之笛》滚动动画",
+    "category": "motion",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "Ocarina of Time in a papercraft scrolling animation. \n\nInsane work by Gemini 4 Neon. Runs in the browser (three.js)\n\nTry the skill: npx skills add xikhar/papercraft",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2124564372186185728/img/uRbTQ0wxzd_esVoo.jpg",
+    "duration": 47
+  },
+  {
+    "id": "2125157673448677586",
+    "handle": "thebuggeddev",
+    "name": "The Bugged Dev",
+    "url": "https://x.com/thebuggeddev/status/2125157673448677586",
+    "date": "2026-11-24",
+    "title": "TITAN 6x6 armored monster truck with driving physics, built from one reference image",
+    "titleZh": "TITAN 6×6 装甲怪兽卡车：一张参考图生成，带驾驶物理",
+    "category": "interactive",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "I put Gemini 4 Neon through one of the hardest 3D engineering challenges I've attempted yet.\n\nTold it to build TITAN 6×6, a futuristic armored monster truck from a single reference image, with actual driving physics and working mechanical systems.\n\nIt used 100+ swarms to push it so hard that the amount of engineering it implemented was too ridiculous.\n\nIt procedurally generated 234K triangles, 92 meshes, 58 independent mechanical pivots, and 25 PBR textures using bpy. Even implemented automated geometry validation to catch duplicate faces, overlapping surfaces, and door collisions.\n\nThis (over) engineering truck features:\n✴️ 6-wheel raycast rigid-body physics across rocky terrain\n✴️ Hydropneumatic suspension with 16cm adjustable lift\n✴️ Terrain-anchored recovery winch simulating ~118kN pulling force\n✴️ 6 interactive mechanical cutaway layers\n✴️ Live CAD, Blueprint X-Ray, and exploded assembly views\n✴️ Custom TSL shaders with dynamic lighting, tire dust, and procedural engine audio\n\nThere was Zero hand modeling and Zero downloaded 3D assets.\n\nThis honestly feels so mind blowing. We're getting to a point where we might be able to design entirely new futuristic vehicles in 3D and eventually turn those designs into real, physical machines.\n\nI'm seriously starting to think Gemini 4 Neon's engineering capabilities go far beyond what most of us imagine. And there might be so much more we haven't even discovered yet.\n\nWe really need to keep pushing these models to their absolute limits. ❤️‍🔥",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125153220083486720/img/y7vmxafueonDK5B6.jpg",
+    "duration": 123.7
+  },
+  {
+    "id": "2123843882937155607",
+    "handle": "thtbee_",
+    "name": "Bee",
+    "url": "https://x.com/thtbee_/status/2123843882937155607",
+    "date": "2026-11-20",
+    "title": "Detailed 3D V12 engine in three.js",
+    "titleZh": "three.js 高精度 V12 发动机 3D 模型",
+    "category": "3d",
+    "models": [
+      "Gemini 4 Neon",
+      "Gemini 4 Hydrogen"
+    ],
+    "text": "I don't think 3D gets any better than this.. Gemini 4 Neon is cracked..\n\nI gave it a task to build an exceptional 3D V12 engine in three.js with a Gemini 4 Hydrogen swarm and Neon as the orchestrator..\n\nAnd holyy this looks absolutely incredible and accurate..\n\nIt took ~2.5hrs total, self iterating and reviewing the model till it was perfect, then it recorded the demo..\n\nUsage ~71% of my 5h, ~12% of my weekly..\n\nNeon is just perfect.. can't even imagine what kind of monster Krypton will be..",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2123843354048053249/img/yfHAPHGqnJwaUWgp.jpg",
+    "duration": 57.6
+  },
+  {
+    "id": "2123259795172212871",
+    "handle": "thtbee_",
+    "name": "Bee",
+    "url": "https://x.com/thtbee_/status/2123259795172212871",
+    "date": "2026-11-19",
+    "title": "Artistic butterflies in three.js",
+    "titleZh": "three.js 艺术蝴蝶动画",
+    "category": "3d",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "Gemini 4 Neon - Artistic Butterflies in three.js\n\nThis thing is literally crazy guys ngl.. it has one of a kind spatial thinking and creativity..\n\nThis whole creation took 57 minutes on xHigh in Antigravity.. ~23% of my 5h and 7% of the weekly limits..\n\nJust watch the whole thing it's so beautiful.. the way it just took the visuals i had in my mind and made it real is.. unreal..",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2123229086801862656/img/ShwgTurijaxLPMM3.jpg",
+    "duration": 53.2
+  },
+  {
+    "id": "2125001629850345678",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2125001629850345678",
+    "date": "2026-11-23",
+    "title": "Shader-rendered dungeon game in a 100 KB HTML file",
+    "titleZh": "100 KB 单文件 HTML 的着色器渲染地牢游戏",
+    "category": "interactive",
+    "models": [
+      "Gemini 4 Neon"
+    ],
+    "text": "Shader-rendered game in a 100KB HTML file, playable in the browser. Made with Gemini 4 Neon using @loktar00's prompt.\n\nhttps://kevintngo.github.io/dungeon-game/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125000303015854081/img/WQHNiPC7xl1m9yXb.jpg",
+    "duration": 20
+  },
+  {
+    "id": "2108709764817408244",
+    "handle": "aichrislee",
+    "name": "AI Chris Lee | Sell AI",
+    "url": "https://x.com/aichrislee/status/2108709764817408244",
+    "date": "2026-10-10",
+    "title": "Interactive cutaway camera lens with explode view in three.js",
+    "titleZh": "three.js 交互式相机镜头剖面与爆炸视图",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "Opus 5.5 just built me a camera lens in 3D.\n\n1 prompt in Claude Code, about 15 minutes. It's cut open down the side, so you watch red, green and blue light bend through the glass and meet on the sensor while the aperture blades open and close. 1 button pulls all 15 parts apart with their names on them. Hover any part and it tells you what it does.\n\nI'm giving away the exact prompt. Steal it ↓\n\nBuild me a camera lens in interactive 3D, in one HTML file with Three.js.\n\nMake it look real: a big black pro zoom lens with its glass front, the rubber focus and zoom rings, the red stripe and the white numbers, and inside it the parts you never get to see. The stack of glass elements in their groups, the aperture blades that open and close, the focus motor, the image stabilizer, the zoom cams, and the gold contacts on the mount. Cut it open down the side so I can see the glass inside, with light passing through it as colored beams that bend and meet on the camera sensor behind it. The aperture blades open and close slowly. I can drag to orbit around it and scroll to zoom.\n\nAdd an Explode button. When I press it, every part slides apart along the lens with its name on a label. Press it again and it all snaps back together. When I hover a part, it lights up and shows one line on what it does.\n\nNo images. Do not ask me any questions. Just build it.",
+    "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2108709599217942528/pu/img/szgBuUoFgdLN7NZl.jpg",
+    "duration": 20,
+    "prompt": "Build me a camera lens in interactive 3D, in one HTML file with Three.js.\n\nMake it look real: a big black pro zoom lens with its glass front, the rubber focus and zoom rings, the red stripe and the white numbers, and inside it the parts you never get to see. The stack of glass elements in their groups, the aperture blades that open and close, the focus motor, the image stabilizer, the zoom cams, and the gold contacts on the mount. Cut it open down the side so I can see the glass inside, with light passing through it as colored beams that bend and meet on the camera sensor behind it. The aperture blades open and close slowly. I can drag to orbit around it and scroll to zoom.\n\nAdd an Explode button. When I press it, every part slides apart along the lens with its name on a label. Press it again and it all snaps back together. When I hover a part, it lights up and shows one line on what it does.\n\nNo images. Do not ask me any questions. Just build it.",
+    "promptUrl": "https://x.com/aichrislee/status/2108709764817408244"
   }
 ]
