@@ -6756,5 +6756,134 @@
     "duration": 20,
     "prompt": "Build me a camera lens in interactive 3D, in one HTML file with Three.js.\n\nMake it look real: a big black pro zoom lens with its glass front, the rubber focus and zoom rings, the red stripe and the white numbers, and inside it the parts you never get to see. The stack of glass elements in their groups, the aperture blades that open and close, the focus motor, the image stabilizer, the zoom cams, and the gold contacts on the mount. Cut it open down the side so I can see the glass inside, with light passing through it as colored beams that bend and meet on the camera sensor behind it. The aperture blades open and close slowly. I can drag to orbit around it and scroll to zoom.\n\nAdd an Explode button. When I press it, every part slides apart along the lens with its name on a label. Press it again and it all snaps back together. When I hover a part, it lights up and shows one line on what it does.\n\nNo images. Do not ask me any questions. Just build it.",
     "promptUrl": "https://x.com/aichrislee/status/2108709764817408244"
+  },
+  {
+    "id": "2129562797533270286",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2129562797533270286",
+    "date": "2026-12-06",
+    "title": "Forest fight animation with every frame drawn in plain JavaScript",
+    "titleZh": "纯 JavaScript 逐帧绘制的森林战斗动画",
+    "category": "motion",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Fable 5.2 made every frame of this forest fight animation with JavaScript",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129561776648048640/img/nUQ7yoXVh92UjWuw.jpg",
+    "duration": 45
+  },
+  {
+    "id": "2129620714445844975",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2129620714445844975",
+    "date": "2026-12-06",
+    "title": "Anime bullet-hell shooter with procedural levels, playable in the browser",
+    "titleZh": "程序化关卡的动漫弹幕射击游戏，浏览器可玩",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "I used fal and Fable 5.2 to make an anime bullet-hell shooter with procedural levels\n\nPlay in your browser: https://kevintngo.github.io/hollowcore/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129617799681351681/img/SZIAkvNbPHrRQJAZ.jpg",
+    "duration": 40
+  },
+  {
+    "id": "2129164016886923498",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2129164016886923498",
+    "date": "2026-12-05",
+    "title": "World beyond the waves: an alien ocean world built in pure code",
+    "titleZh": "浪之彼端：纯代码构建的外星海洋世界",
+    "category": "3d",
+    "models": [
+      "Sonnet 5.6"
+    ],
+    "text": "Sonnet 5.6/Next: world beyond the waves \n\nthis is the new checkpoint that’s been routing for a few days, the quality is looking more cracked than the last one. \n\nthis is a Sonnet model, by the way. not Opus or Fable.\n\nit build this entire alien ocean world with pure code in almost 2 hours and used 21M tokens (20.8M input tokens, cached)\n\nwe’re about to get another wave of seriously powerful models. the next few months are going to be so fun :)",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129163436026220544/img/UzXuv9WK1KRwSQkX.jpg",
+    "duration": 62
+  },
+  {
+    "id": "2129242564347789498",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2129242564347789498",
+    "date": "2026-12-05",
+    "title": "Routed Sonnet 5.6 vs routed Astra on the same prompt",
+    "titleZh": "同一提示词：路由版 Sonnet 5.6 对比路由版 Astra",
+    "category": "comparison",
+    "models": [
+      "Sonnet 5.6",
+      "GPT-6.2 Astra"
+    ],
+    "text": "Sonnet 5.6 (routed) vs Routed Astra. \n\nit seems both Anthropic and OpenAI are now A/B testing newer checkpoints, and the difference from their previous versions is becoming very hard to ignore.\n\n- routed sonnet (xhigh) on the same prompt took 17 minutes  \n- routed astra (max) took 30 minutes in codex \n\na few months from now, sonnet 5.5 and gpt 6 astra are going to look primitive. we'll go back to them and be shocked at what they couldn't do. \n\nand it feels like it's only speeding up from here.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129242175145717760/img/zW75o3Ct8XancQif.jpg",
+    "duration": 15
+  },
+  {
+    "id": "2129317488941048166",
+    "handle": "xikhar",
+    "name": "Shikhar",
+    "url": "https://x.com/xikhar/status/2129317488941048166",
+    "date": "2026-12-05",
+    "title": "Paper Odyssey: papercraft journey in three.js",
+    "titleZh": "纸艺奥德赛：three.js 纸艺风旅程动画",
+    "category": "motion",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "Paper Odyssey \n\nOpus 5.5 + three.js + papercraft + fal\n\nAmazing to see the skill reach 3000 stars on github!\n\nTry it: npx skills add xikhar/papercraft",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129313580361437184/img/dvoKOqrkQM0hbVlr.jpg",
+    "duration": 59.7
+  },
+  {
+    "id": "2129223856821039248",
+    "handle": "notjazii",
+    "name": "J A Z I I",
+    "url": "https://x.com/notjazii/status/2129223856821039248",
+    "date": "2026-12-05",
+    "title": "Routed Astra vs GPT-6.2 Astra on the same prompt at max reasoning",
+    "titleZh": "同一提示词最高推理：路由版 Astra 对比 GPT-6.2 Astra",
+    "category": "comparison",
+    "models": [
+      "GPT-6.2 Astra"
+    ],
+    "text": "routed astra vs 6.2 astra\n\nmodel is routing for very small number of users so very hard to test but was able to get few tests run\n\nsame prompt on max reasoning in codex and you can see a huge difference\n\n> routed astra was done in about 30 mins\n> 6.2 astra took over an hour to make this\n\nmodel is routing on either max or xhigh reasoning so run prompt and lemme know if you have it or not",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129223800797732864/img/8TDoIq6o3AQFXTaQ.jpg",
+    "duration": 12
+  },
+  {
+    "id": "2129687903529775457",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2129687903529775457",
+    "date": "2026-12-06",
+    "title": "Three.js seaplane planned and built by Fable 5.2 Ultra",
+    "titleZh": "Fable 5.2 Ultra 规划并构建的 three.js 水上飞机",
+    "category": "3d",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Never let Fable 5.2 Ultra write a 12,000-word prompt for you\n\n4 weeks ago I asked it to plan and build the best Three.js seaplane it could:\n\n- 4% of my Max plan just for the prompt\n- 23% just to get a mockup\n\nI said I'd finish it with Ultra. yeah haters, turns out I'm not rich enough for that lmao\n\nso I switched to High/Extra and it drained another 35% and 6 more HOURS\n\ntotal: 9 hours and 62% of my Max plan for this\n\nwas it fun? maybe\nwould I try it again? never",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129687364536614912/img/vnhXyr0ZBuP-0w5C.jpg",
+    "duration": 23.2
+  },
+  {
+    "id": "2129334143251067068",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2129334143251067068",
+    "date": "2026-12-05",
+    "title": "Gravity Defied remake upgraded to 3D in three.js",
+    "titleZh": "three.js 升级版 3D《Gravity Defied》摩托游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.2 Astra"
+    ],
+    "text": "No idea if Astra 6.3 is real, but 6.2 just took me back to my childhood\n\n20 years ago I was playing Gravity Defied on a button phone\n\ntoday GPT Astra cooked an upgraded Three.js version in 51 minutes for just 7%\n\n4 quick tips so your 2D AI games actually look good:\n\n1 - visuals are everything in 2D. make a strong art ref first with Grok / Nano Banana / GPT\n2 - don't use the whole image as a background or it won't line up. cut it into separate objects\n3 - hero objects (like the whale) can just be an image, and code makes them move\n4 - have it trace the art into vector shapes so it stays sharp at any size",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129333971276165122/img/ykwpaihtVJG_SlGB.jpg",
+    "duration": 54.7
   }
 ]
