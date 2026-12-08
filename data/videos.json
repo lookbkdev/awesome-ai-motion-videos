@@ -6885,5 +6885,53 @@
     "text": "No idea if Astra 6.3 is real, but 6.2 just took me back to my childhood\n\n20 years ago I was playing Gravity Defied on a button phone\n\ntoday GPT Astra cooked an upgraded Three.js version in 51 minutes for just 7%\n\n4 quick tips so your 2D AI games actually look good:\n\n1 - visuals are everything in 2D. make a strong art ref first with Grok / Nano Banana / GPT\n2 - don't use the whole image as a background or it won't line up. cut it into separate objects\n3 - hero objects (like the whale) can just be an image, and code makes them move\n4 - have it trace the art into vector shapes so it stays sharp at any size",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129333971276165122/img/ykwpaihtVJG_SlGB.jpg",
     "duration": 54.7
+  },
+  {
+    "id": "2125334916305231885",
+    "handle": "anstapnever",
+    "name": "anstap",
+    "url": "https://x.com/anstapnever/status/2125334916305231885",
+    "date": "2026-11-24",
+    "title": "78-second anime fight short rendered in three.js, 31 shots, all code",
+    "titleZh": "纯 three.js 渲染的 78 秒动漫打斗短片，31 个镜头全靠代码",
+    "category": "motion",
+    "models": [
+      "Opus 5.6"
+    ],
+    "text": "Claude Opus 5.6 just animated a full anime fight without After Effects...\n\ni still can't believe this was made in three.js\n\ni built this 78-second anime short with Claude Opus 5.6, no image generation, no video models, only code\n\n> six agent teams working in parallel: city, sky, warlord, capybara, FX, sound\n> rendered right in the browser, no After Effects, no Blender\n> 31 shots, 1,877 frames, every one rendered by code\n> a whole city on a ring around a planet, and a 7 km hive ship\n> every frame tested for clipping before the render\n> a real orchestral score, synced hit by hit\n\nfull prompt + code in the comments\n\nthen, read the complete Motion Design guide",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125334688239869953/img/h5k6snzvTLrExi9H.jpg",
+    "duration": 78.2
+  },
+  {
+    "id": "2125584762710466881",
+    "handle": "RezAIT00",
+    "name": "Rez",
+    "url": "https://x.com/RezAIT00/status/2125584762710466881",
+    "date": "2026-11-25",
+    "title": "One-shot cinematic live city with water physics in three.js",
+    "titleZh": "three.js 一次生成的电影感活城市，含水面物理",
+    "category": "3d",
+    "models": [
+      "Opus 5.6"
+    ],
+    "text": "Opus 5.6 (next) made a live city. \n\nThis was a one shot generation, yes i did not ask it to correct anything. It's not PERFECT, but that's the point. I wanted to show you the raw capabilities of this model. Please take note of how the water physics work, the attention to detail, honestly the entire cinematic scene.\n\nThe craziest part? This was ALL threeJS, no external assets, everything code. \n\nThere is no model that can do this in a single shot. Not fable, not astra, not neon.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125583656576053249/img/sb7HUQRhItH05Amy.jpg",
+    "duration": 66
+  },
+  {
+    "id": "2125625555328405599",
+    "handle": "RezAIT00",
+    "name": "Rez",
+    "url": "https://x.com/RezAIT00/status/2125625555328405599",
+    "date": "2026-11-25",
+    "title": "Animated webtoon made entirely in three.js with no external assets",
+    "titleZh": "无外部素材、纯 three.js 的动态条漫",
+    "category": "motion",
+    "models": [
+      "Opus 5.6"
+    ],
+    "text": "Opus 5.6 (next) made a webtoon, but animated. \n\nThis is ENTIRELY code all threejs, not external assets, everything pure raw model capability. \n\nOnce again this model is just insane. I would not be surprised if this model is actually called Opus 6 because it's just mind blowing. \n\nLet me know if you want some more animation showcases. I have a few ready :)",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125625044189458432/img/9Rhe35pvxr2ynITW.jpg",
+    "duration": 21.5
   }
 ]
