@@ -973,5 +973,20 @@
     "id": "2125779072470986927",
     "handle": "JamesMalsawm",
     "reason": "reposts Marcel's text and video (already listed) with models swapped"
+  },
+  {
+    "id": "2130396200457187349",
+    "handle": "marcthecreatorr",
+    "reason": "same-prompt 3D comparison, code/framework not stated"
+  },
+  {
+    "id": "2130370944333934649",
+    "handle": "marcthecreatorr",
+    "reason": "image model post, no code-made video"
+  },
+  {
+    "id": "2130339157843263551",
+    "handle": "kevin_t_ngo",
+    "reason": "explainer built with fal generated media, not code-driven"
   }
 ]

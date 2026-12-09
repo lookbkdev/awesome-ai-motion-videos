@@ -6933,5 +6933,102 @@
     "text": "Opus 5.6 (next) made a webtoon, but animated. \n\nThis is ENTIRELY code all threejs, not external assets, everything pure raw model capability. \n\nOnce again this model is just insane. I would not be surprised if this model is actually called Opus 6 because it's just mind blowing. \n\nLet me know if you want some more animation showcases. I have a few ready :)",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125625044189458432/img/9Rhe35pvxr2ynITW.jpg",
     "duration": 21.5
+  },
+  {
+    "id": "2130398591084839152",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2130398591084839152",
+    "date": "2026-12-08",
+    "title": "Playable Mad Max car and scene in Three.js from two photos",
+    "titleZh": "仅凭两张照片用 Three.js 复刻可玩的《疯狂的麦克斯》座驾与场景",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "I don't know if this is routed Opus 5.6 or not, BUT\n\n\"Opus 5.5 Max\" recreated an iconic Mad Max car + scene in Three.js from scratch using just 2 photos\n\nplanned 6 stages\ntook 2.5h\nate 2.58M output tokens\n\nplayable in my browser on iGPU, gameplay at 0:10",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130398469470724096/img/0zOrK6NLV8uxkm-9.jpg",
+    "duration": 53.6
+  },
+  {
+    "id": "2130306311766020606",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2130306311766020606",
+    "date": "2026-12-08",
+    "title": "Blender MCP racing helmet scene: Gemini 4 Neon vs GPT 6.2 Astra",
+    "titleZh": "Blender MCP 赛车头盔场景对比：Gemini 4 Neon vs GPT 6.2 Astra",
+    "category": "comparison",
+    "models": [
+      "Gemini 4 Neon",
+      "GPT 6.2 Astra"
+    ],
+    "text": "Is that really Gemini 4 Neon, or did Google route it to Krypton??\n\npeople say Neon X-High is a new model, so I tested mine in Blender:\n\n- Neon X-High: 1h 04m, 12%\n- GPT 6.2 Astra X-High: 28m, 9%\n\nsame 3D \"Schumacher helmet\" prompt\n\nis this Krypton, or did Neon just mog Astra?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130305594481426432/img/pjdJlU9ke8tagSz0.jpg",
+    "duration": 19.3
+  },
+  {
+    "id": "2130290361557798939",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2130290361557798939",
+    "date": "2026-12-08",
+    "title": "3D sailing ship in Three.js: hull, rigging, sails and ocean",
+    "titleZh": "Three.js 3D 帆船：船体、索具、风帆与海面全由代码生成",
+    "category": "3d",
+    "models": [
+      "Sonnet 5.6 Next"
+    ],
+    "text": "Sonnet 5.6/Next: 3D Sailing Ship\n\nthis is sonnet 5.5 on xhigh in claude code that got routed to the recent checkpoint and tested few days ago. \n\n- ~1hr, est. ~55M tokens\n- everything is three.js, the hull, rigging, sails and the ocean\n\nsonnet was always the more affordable option compared to opus now it’s about to have its own Fable moment. \n\nwhatever Anthropic ships in the next few weeks, i just hope this checkpoint doesn't get nerfed before release.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130289812414271488/img/CMJN4ED7wDjWXY__.jpg",
+    "duration": 58.8
+  },
+  {
+    "id": "2130295988590137593",
+    "handle": "AnikaCodes",
+    "name": "Anika",
+    "url": "https://x.com/AnikaCodes/status/2130295988590137593",
+    "date": "2026-12-08",
+    "title": "Pelican riding a galloping horse through a 3D Western canyon, single HTML file",
+    "titleZh": "单个 HTML 文件生成的 3D 西部场景：鹈鹕骑着奔马穿越峡谷",
+    "category": "3d",
+    "models": [
+      "Sonnet 5.6 Next"
+    ],
+    "text": "Got bored of the pelican on a bicycle benchmark, so I asked the new Sonnet 5.6 (next) checkpoint (routed Sonnet 5.5) to build a 3D Western scene of a pelican riding a galloping horse instead. (sound on)\n\nEverything runs in a single HTML file. The desert canyon, the gallop animation, the hoofbeats and wind are built from scratch in code. No outside 3D models, textures, or audio files.\n\nCan't believe a mid-sized model is pulling off 3D scenes like this now. Not ready for what Astra 6.3, Opus 5.6, and Gemini Krypton do next.",
+    "thumb": "https://pbs.twimg.com/media/HZBU55zbgAAuw9M.jpg",
+    "duration": 18
+  },
+  {
+    "id": "2130441103069634673",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2130441103069634673",
+    "date": "2026-12-08",
+    "title": "Ashgate: a sci-fi turn-based RPG playable in the browser",
+    "titleZh": "Ashgate：可在浏览器中游玩的科幻回合制 RPG",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "I used fal and Fable 5.2 to make a sci-fi turn-based RPG \n\nPlay in your browser: https://kevintngo.github.io/ashgate/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130440299759718400/img/Nweb26wIBm6UELkz.jpg",
+    "duration": 51.7
+  },
+  {
+    "id": "2130424840687636499",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2130424840687636499",
+    "date": "2026-12-08",
+    "title": "Pocketling 2: a customizable 3D pocket pet in Three.js",
+    "titleZh": "Pocketling 2：Three.js 打造的可定制 3D 口袋宠物",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Pocketling 2 is a customizable pocket pet with a wide pixel screen, twelve action buttons, and a charm chain.\n\nMade with fal, Fable 5.2, and three.js.\n\nOpen-source and playable here: https://kevintngo.github.io/pocketling2/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130424081577373696/img/ty_MEwKPry2RbxRO.jpg",
+    "duration": 54.5
   }
 ]
