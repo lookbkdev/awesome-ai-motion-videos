@@ -988,5 +988,25 @@
     "id": "2130339157843263551",
     "handle": "kevin_t_ngo",
     "reason": "explainer built with fal generated media, not code-driven"
+  },
+  {
+    "id": "2130638020839633229",
+    "handle": "maxt3chno",
+    "reason": "blind test vs human animation, no workflow or prompt shown"
+  },
+  {
+    "id": "2130128573747036616",
+    "handle": "xikhar",
+    "reason": "assets from image-to-3D generators, not mainly code"
+  },
+  {
+    "id": "2130764783620432272",
+    "handle": "AnikaCodes",
+    "reason": "1-second clip, too short"
+  },
+  {
+    "id": "2130402094209499223",
+    "handle": "xikhar",
+    "reason": "Nano Banana depth-map demo, not model-written code"
   }
 ]

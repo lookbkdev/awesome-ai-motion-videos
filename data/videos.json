@@ -7030,5 +7030,122 @@
     "text": "Pocketling 2 is a customizable pocket pet with a wide pixel screen, twelve action buttons, and a charm chain.\n\nMade with fal, Fable 5.2, and three.js.\n\nOpen-source and playable here: https://kevintngo.github.io/pocketling2/",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130424081577373696/img/ty_MEwKPry2RbxRO.jpg",
     "duration": 54.5
+  },
+  {
+    "id": "2130770581478133830",
+    "handle": "maxt3chno",
+    "name": "Max",
+    "url": "https://x.com/maxt3chno/status/2130770581478133830",
+    "date": "2026-12-09",
+    "title": "Blender CLI coconut house underwater scene: Fable 5.2 Low vs Opus 5.5 Max",
+    "titleZh": "Blender 命令行搭建水下椰子屋场景对比：Fable 5.2 Low vs Opus 5.5 Max",
+    "category": "comparison",
+    "models": [
+      "Fable 5.2",
+      "Opus 5.5"
+    ],
+    "text": "So basically Fable 5.2 Low > Opus 5.5 Max in 3D\n\nalways thought Opus Max = Fable Low/Medium in Blender, BUT:\n\n- Fable Low: 39 min, 3% of Max plan\n- Opus Max: 1h 44 min, 3% of Max plan\n\nis Opus 5.5 that nerfed or was it always like this?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130768995926118401/img/fv9pIv_gf59mn9Rj.jpg",
+    "duration": 20
+  },
+  {
+    "id": "2130647848228450665",
+    "handle": "notjazii",
+    "name": "J A Z I I",
+    "url": "https://x.com/notjazii/status/2130647848228450665",
+    "date": "2026-12-09",
+    "title": "Future city walk coded and rendered in Blender, no external assets",
+    "titleZh": "纯代码在 Blender 中渲染的未来城市漫步，零外部素材",
+    "category": "3d",
+    "models": [
+      "Opus Next"
+    ],
+    "text": "Opus Next (5.6): future city walk\n\neverything you see was made code and rendered in blender. no external assets were used\n\nno idea what they are feeding these models but both next sonnet and opus are just too good at everything",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130645486935953408/img/K-b-HDjgn5CEkv_H.jpg",
+    "duration": 15
+  },
+  {
+    "id": "2130233460816248933",
+    "handle": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2130233460816248933",
+    "date": "2026-12-08",
+    "title": "Pocketling: a playable Tamagotchi-style pet in three.js",
+    "titleZh": "Pocketling：three.js 做的可玩电子宠物",
+    "category": "interactive",
+    "models": [
+      "Fable 5.2"
+    ],
+    "text": "Pocketling is a Tamagotchi-inspired pet. Made with Fable 5.2 and three.js.\n\nOpen-source and playable here: https://kevintngo.github.io/pocketling/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130232488157220864/img/IQCKkFDFxiqFlJL7.jpg",
+    "duration": 23.6
+  },
+  {
+    "id": "2130401844107317625",
+    "handle": "AnikaCodes",
+    "name": "Anika",
+    "url": "https://x.com/AnikaCodes/status/2130401844107317625",
+    "date": "2026-12-08",
+    "title": "3D anti-aircraft intercept scene in one file, with code-generated sound",
+    "titleZh": "单文件 3D 防空拦截场景，音效也由代码合成",
+    "category": "3d",
+    "models": [
+      "Sonnet 5.6"
+    ],
+    "text": "Built this 3D anti-aircraft intercept scene in a single file with Claude Sonnet 5.6.\n\nRadar lock, twin-barrel AA fire, burning crash. Even the sound effects are generated purely with code.\n\nWatch with sound on.",
+    "thumb": "https://pbs.twimg.com/media/HZC1LqhbQAApo_t.jpg",
+    "duration": 37.9
+  },
+  {
+    "id": "2130530135741009939",
+    "handle": "AnikaCodes",
+    "name": "Anika",
+    "url": "https://x.com/AnikaCodes/status/2130530135741009939",
+    "date": "2026-12-09",
+    "title": "Pelican flying a plane that breaks down mid-flight, in Three.js",
+    "titleZh": "Three.js 动画：鹈鹕驾驶飞机，半空中飞机解体后鹈鹕飞走",
+    "category": "motion",
+    "models": [
+      "Sonnet 5.6"
+    ],
+    "text": "After yesterday's pelican riding a horse, someone suggested a pelican flying a plane.\n\nAsked the new Sonnet 5.6 (next) checkpoint (routed to Sonnet 5.5) to code the whole thing in Three.js.\n\nThe plane breaks down mid-flight, and the pelican just bails and flies away 🤣🤣",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130530063942832128/img/gd-yMF8NaIoZEwRo.jpg",
+    "duration": 10
+  },
+  {
+    "id": "2130724342384521461",
+    "handle": "EnvolDev",
+    "name": "Tony",
+    "url": "https://x.com/EnvolDev/status/2130724342384521461",
+    "date": "2026-12-09",
+    "title": "40-second Three.js superbike duel: Opus 5.5 vs GPT-6.2 Astra",
+    "titleZh": "40 秒 Three.js 超级摩托对决短片：Opus 5.5 vs GPT-6.2 Astra",
+    "category": "comparison",
+    "models": [
+      "Opus 5.5",
+      "GPT-6.2 Astra"
+    ],
+    "text": "Opus 5.5 vs GPT-6.2 Astra 🏍️\n\nThis is insane 🤯 Same prompt, one shot, two totally different films.\n\nAstra looks beautiful, but it's just two bikes going straight 😳\n\nOpus 5.5 cost over 4x more, but it built a real race, bikes leaning into the bend 🏆\n\nI asked both to build a 40-second motorcycle race in Three.js, two riders fighting for the lead on a mountain road, to see if an AI can make things happen, not just make them pretty.\n\nSame Sapphire Superbike Duel prompt:\nOpus 5.5: $53.78 · 3h 28m 9s\nGPT-6.2 Astra: $12.66 · 1h 34m 58s\n\nAstra's lake, glacier and little houses are the best scenery in the video, for over 4x less 💸\n\nBut I asked for a race, and only Opus made one 💀\n\nIt's about time for GPT-6.3 👀",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130723488235507712/img/yoD0OWA6p0USGJY_.jpg",
+    "duration": 40
+  },
+  {
+    "id": "2130338615276237304",
+    "handle": "EnvolDev",
+    "name": "Tony",
+    "url": "https://x.com/EnvolDev/status/2130338615276237304",
+    "date": "2026-12-08",
+    "title": "Scarlet Fjord cable car film: Fable 5.2 vs Astra vs Opus 5.5 vs Sol",
+    "titleZh": "红色缆车穿越峡湾短片四模型对比：Fable 5.2 / Astra / Opus 5.5 / Sol",
+    "category": "comparison",
+    "models": [
+      "Fable 5.2",
+      "GPT-6.2 Astra",
+      "Opus 5.5",
+      "GPT-6.2 Sol"
+    ],
+    "text": "Fable 5.2 vs GPT-6.2 Astra vs Opus 5.5 vs GPT-6.2 Sol 🚡\n\nThis is insane 🤯 \n\nFable 5.2 cost $136.66 for this film. GPT-6.2 Astra cost $10.10... and Astra's fjord looks the most real. Haze, mist off the waterfall... I'd pick it every time 😱\n\nI asked four AI models to build the same 25-second film of a red cable car crossing a fjord, to see if the expensive model is worth it 👀\n\nSame Scarlet Fjord prompt:\nFable 5.2: $136.66 · 2h 42m 43s\nGPT-6.2 Astra: $10.10 · 48m 49s\nOpus 5.5: $27.53 · ≈2h 17m 17s\nGPT-6.2 Sol: $1.62 · 38m 28s\n\nFable built the best waterfall, I'll give it that... but for over 13x the price 💀\n\nAnd Sol cost less than two dollars and still got the cable car, the waterfall and a village on the shore 😳\n\nAstra's passengers are ready-made 3D people, which the prompt allowed. Fable, Opus and Sol built theirs from scratch.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130327768215019521/img/IhHajYmnaS5HMAtk.jpg",
+    "duration": 25
   }
 ]
