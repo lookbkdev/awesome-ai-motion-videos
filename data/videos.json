@@ -7147,5 +7147,89 @@
     "text": "Fable 5.2 vs GPT-6.2 Astra vs Opus 5.5 vs GPT-6.2 Sol 🚡\n\nThis is insane 🤯 \n\nFable 5.2 cost $136.66 for this film. GPT-6.2 Astra cost $10.10... and Astra's fjord looks the most real. Haze, mist off the waterfall... I'd pick it every time 😱\n\nI asked four AI models to build the same 25-second film of a red cable car crossing a fjord, to see if the expensive model is worth it 👀\n\nSame Scarlet Fjord prompt:\nFable 5.2: $136.66 · 2h 42m 43s\nGPT-6.2 Astra: $10.10 · 48m 49s\nOpus 5.5: $27.53 · ≈2h 17m 17s\nGPT-6.2 Sol: $1.62 · 38m 28s\n\nFable built the best waterfall, I'll give it that... but for over 13x the price 💀\n\nAnd Sol cost less than two dollars and still got the cable car, the waterfall and a village on the shore 😳\n\nAstra's passengers are ready-made 3D people, which the prompt allowed. Fable, Opus and Sol built theirs from scratch.",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130327768215019521/img/IhHajYmnaS5HMAtk.jpg",
     "duration": 25
+  },
+  {
+    "id": "2129110673883902311",
+    "handle": "whizz_xD",
+    "name": "whizz",
+    "url": "https://x.com/whizz_xD/status/2129110673883902311",
+    "date": "2026-12-05",
+    "title": "Fully programmatic 3D animation: Python geometry, Blender Cycles render",
+    "titleZh": "纯代码生成的 3D 动画：Python 建模 + Blender Cycles 渲染",
+    "category": "motion",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "built with claude code (opus 5.5)\n\nno video-generation model was used\n\nthe entire animation was created programmatically:\n\n- python generated the character geometry, animation, snow, fog and sound\n- blender cycles rendered the 3d scenes\n- opencv, numpy, numba and scipy handled - - various processing tasks\n- no ai image or video models, downloaded assets or premade textures were used",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129110629306736640/img/Xcxds1AeuDCWUdSR.jpg",
+    "duration": 20.4
+  },
+  {
+    "id": "2129956932014219695",
+    "handle": "Grrted",
+    "name": "Garret",
+    "url": "https://x.com/Grrted/status/2129956932014219695",
+    "date": "2026-12-07",
+    "title": "Original Three.js game built in 24 hours with an AI stack",
+    "titleZh": "24 小时用 AI 工具链做出的 Three.js 原创游戏",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "I made a full original game in 24 hours using this AI Stack: \n\nOpus 5.5 + Flux 3 Max + GPT Image + Tripo + Blender + Three.js\n\nCheck it out!",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129576613776134144/img/nfjTm0Lf7R_B7GzS.jpg",
+    "duration": 38.6
+  },
+  {
+    "id": "2129510962940072293",
+    "handle": "treyscalez",
+    "name": "trey",
+    "url": "https://x.com/treyscalez/status/2129510962940072293",
+    "date": "2026-12-06",
+    "title": "Vox-style explainer animation built with a Claude skill",
+    "titleZh": "用 Claude 技能做出的 Vox 风格讲解动画",
+    "category": "motion",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "this vox style animations are insanely easy to make with opus 5.5\n\ni made this video with a skill and voice over using claude only \n\nthis used used to take hours of professional motion graphics and a budget\n\nwell, not anymore cause am giving the entire skill for free\n\nsave the article & check it later",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129510742386782210/img/snASHqzKgzzYCmKR.jpg",
+    "duration": 32.3
+  },
+  {
+    "id": "2128487697157435397",
+    "handle": "Bhavani_00007",
+    "name": "Bhavy☄️",
+    "url": "https://x.com/Bhavani_00007/status/2128487697157435397",
+    "date": "2026-12-03",
+    "title": "Rooster Run 3D game in one shot",
+    "titleZh": "一次生成的 3D 游戏《Rooster Run》",
+    "category": "3d",
+    "models": [
+      "MiniMax M4",
+      "Gemini 4 Neon"
+    ],
+    "text": "MiniMax M4 could be the Model of the Year.\n\nI tested it using the Rooster Run prompt.\n\n>  MiniMax M4: $1.05 | 6 mins\n>  Gemini 4 Neon: $3.80 | 7 mins\n\nMiniMax M4 is a huge leap over M3. It's outperforming Neon, Opus 5.5, and Fable 5.2 in my tests. Its 3D capabilities are seriously impressive. \n\nThis is a single-shot output from M4, and just look at the level of detail.Neon, on the other hand, looks a little more saturated. I honestly didn't expect this much. This could be the Model of the Year for sure.\n\nYou are not ready for this model.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128487404193603584/img/pey6pVvko8roaJzV.jpg",
+    "duration": 20
+  },
+  {
+    "id": "2128319961458167876",
+    "handle": "SPAC89",
+    "name": "Iam_",
+    "url": "https://x.com/SPAC89/status/2128319961458167876",
+    "date": "2026-12-03",
+    "title": "Same 3D prompt across MiniMax M4, Fable 5.2, Opus 5.5 and Gemini 4 Neon",
+    "titleZh": "同一 3D 提示词对比：MiniMax M4、Fable 5.2、Opus 5.5、Gemini 4 Neon",
+    "category": "comparison",
+    "models": [
+      "MiniMax M4",
+      "Fable 5.2",
+      "Opus 5.5",
+      "Gemini 4 Neon"
+    ],
+    "text": "🚨 MiniMax M4 better than Fable 5.2 and Opus 5.5? \n\nI got early access to MiniMax M4 and ran over 30 of my own 3D benchmarks, I really wasn't expecting these results. The improvement over M3.1 Flash is huge and in some of my tests it's already outperforming frontier models\n\njust look at the lighting, shadows and level of detail compared to Fable 5.2, Opus 5.5 and Gemini 4 Neon, all using the exact same prompt\n\nI still don't know how many parameters M4 has, but if MiniMax releases the weights, I think it could easily become one of the top 2 open weight models in the world, Which model looks better to you?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128316304406851584/img/Exc3DYRsbj461p1f.jpg",
+    "duration": 15
   }
 ]

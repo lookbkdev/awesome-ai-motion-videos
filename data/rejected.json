@@ -1008,5 +1008,50 @@
     "id": "2130402094209499223",
     "handle": "xikhar",
     "reason": "Nano Banana depth-map demo, not model-written code"
+  },
+  {
+    "id": "2130360687767486563",
+    "handle": "mojunel",
+    "reason": "robotics demo, not code-made animation"
+  },
+  {
+    "id": "2130132911877943673",
+    "handle": "SeungheonO",
+    "reason": "voice assistant screen demo"
+  },
+  {
+    "id": "2130000845865697423",
+    "handle": "kevin_t_ngo",
+    "reason": "tutorial breakdown video, not the piece itself"
+  },
+  {
+    "id": "2129988646073692343",
+    "handle": "de1lymoon",
+    "reason": "prompt/tool promo, not clearly code-made animation"
+  },
+  {
+    "id": "2129938139993264186",
+    "handle": "HarshithLucky3",
+    "reason": "reaction video, no code-made evidence"
+  },
+  {
+    "id": "2129408408449351802",
+    "handle": "loic_2002",
+    "reason": "joke/meme test"
+  },
+  {
+    "id": "2128814137581125744",
+    "handle": "itsshara_ai",
+    "reason": "Seedance AI video"
+  },
+  {
+    "id": "2128121009949556948",
+    "handle": "davydavincii",
+    "reason": "edited footage"
+  },
+  {
+    "id": "2127963830340698481",
+    "handle": "evanpark99",
+    "reason": "plain test with game-breaking bug"
   }
 ]
