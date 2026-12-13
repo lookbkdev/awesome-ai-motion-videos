@@ -7231,5 +7231,119 @@
     "text": "🚨 MiniMax M4 better than Fable 5.2 and Opus 5.5? \n\nI got early access to MiniMax M4 and ran over 30 of my own 3D benchmarks, I really wasn't expecting these results. The improvement over M3.1 Flash is huge and in some of my tests it's already outperforming frontier models\n\njust look at the lighting, shadows and level of detail compared to Fable 5.2, Opus 5.5 and Gemini 4 Neon, all using the exact same prompt\n\nI still don't know how many parameters M4 has, but if MiniMax releases the weights, I think it could easily become one of the top 2 open weight models in the world, Which model looks better to you?",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128316304406851584/img/Exc3DYRsbj461p1f.jpg",
     "duration": 15
+  },
+  {
+    "id": "2131464609550958687",
+    "handle": "MohammedAshraf",
+    "name": "Mohamed Ashraf",
+    "url": "https://x.com/MohammedAshraf/status/2131464609550958687",
+    "date": "2026-12-11",
+    "title": "Browser boss fight built with Opus 5.5 and three.js",
+    "titleZh": "Opus 5.5 用 three.js 做的浏览器 Boss 战游戏",
+    "category": "interactive",
+    "models": [
+      "Opus 5.5"
+    ],
+    "text": "Claude Opus 5.5 built this boss fight. It runs in the browser.\n\nStack: Opus 5.5 + Nano Banana + Tripo + ElevenLabs + Three.js\n\nFull workflow below:",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131459280700354560/img/n0i_qVsemPPpzu5h.jpg",
+    "duration": 57
+  },
+  {
+    "id": "2131539183445446770",
+    "handle": "TokenGremlin",
+    "name": "Token Gremlin",
+    "url": "https://x.com/TokenGremlin/status/2131539183445446770",
+    "date": "2026-12-11",
+    "title": "Dark fantasy RPG with a gothic cathedral and caped knight, procedural three.js",
+    "titleZh": "GPT-6.3 Astra 生成的暗黑奇幻 RPG：哥特教堂与披风骑士（three.js）",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with articulated armor and a dynamic cape.\n\nThe result is unbelievable. In under an hour, using only 2% of the $200 Pro plan quota, the model built all of this from scratch, without using a single external asset.\n\nEvery model was procedurally generated, including assets built in Blender, characters with 56-bone skeletons, 10 animations, and a cape with 35 bones dedicated just to its movement.\n\nBest of all, the entire game runs straight in the browser, inside a single 9.3 MB HTML file. This is just insane. I'm blown away.\n\nPlayable link below.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg",
+    "duration": 55.5
+  },
+  {
+    "id": "2131619082755555557",
+    "handle": "Dimillian",
+    "name": "Thomas Ricouard",
+    "url": "https://x.com/Dimillian/status/2131619082755555557",
+    "date": "2026-12-12",
+    "title": "Architectural house film rendered in Blender Cycles with GPT-6.3 Astra",
+    "titleZh": "GPT-6.3 Astra 驱动 Blender 渲染的 4K 住宅建筑短片",
+    "category": "motion",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "It's time for another house demo! This time with GPT-6.3 Astra! Better than ever at 3D modelling. Also no tricks here, no camera camera lens effect, no trickery. Full native 4K Blender Cycle frames assembled into a film. \nThe glass transition is amazing!",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131295217353412608/img/KUPj2uSIYnRvSo34.jpg",
+    "duration": 50
+  },
+  {
+    "id": "2131537806073684464",
+    "handle": "dkundel",
+    "name": "dominik kundel",
+    "url": "https://x.com/dkundel/status/2131537806073684464",
+    "date": "2026-12-11",
+    "title": "40-second sunset forest drive from a custom GPU renderer written from scratch",
+    "titleZh": "从零手写 GPU 渲染器生成的 40 秒日落林间驾驶镜头",
+    "category": "motion",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "This was a single prompt with GPT-6.3 Astra on Persistent and a 6h budget. The entire renderer is built from scratch.\n\n👇 Full prompt 👇\n\nCan you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg",
+    "duration": 40,
+    "prompt": "Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+    "promptUrl": "https://x.com/dkundel/status/2131537806073684464"
+  },
+  {
+    "id": "2131504247506411712",
+    "handle": "Kisalay_",
+    "name": "Kisalay",
+    "url": "https://x.com/Kisalay_/status/2131504247506411712",
+    "date": "2026-12-11",
+    "title": "Pip the butterflyfish: 105-second 3D short film built in Blender",
+    "titleZh": "小蝴蝶鱼 Pip：Blender 全程生成的 105 秒 3D 动画短片",
+    "category": "motion",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT 6.3 Astra just created an entire 3D animated short film from a single prompt.\n\nMeet Pip, a tiny yellow butterflyfish exploring a world much bigger than himself.\n\nThe entire film was built from scratch using Blender.\n\n• 2,520 animated frames\n• 105 seconds of animation\n• Custom 3D characters and environments\n• Expressive facial animations\n• Underwater lighting and physics effects\n• Orchestral music and sound design\n• Zero downloaded 3D models\n\nEven the smallest details were animated, from Pip waving his fins to a single bubble of relief after escaping a shark.\n\nAnd somewhere along the journey, a rock opens its eye.\n\nImagine what independent creators will be able to produce a year from now.\n\nSound on. Enjoy the film. 🐠",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131504179239956480/img/RFQ5QRy2nHj1xwtH.jpg",
+    "duration": 105
+  },
+  {
+    "id": "2131493531911090261",
+    "handle": "AiBattle_",
+    "name": "AiBattle",
+    "url": "https://x.com/AiBattle_/status/2131493531911090261",
+    "date": "2026-12-11",
+    "title": "45-second mecha battle animation written entirely in code",
+    "titleZh": "纯代码生成的 45 秒机甲对战动画",
+    "category": "motion",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds)\n\nAstra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25 minutes",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131493148580835328/img/3hHjzoE2lk5MxDev.jpg",
+    "duration": 45
+  },
+  {
+    "id": "2131492760255369600",
+    "handle": "0x00B1",
+    "name": "Allen Goodman",
+    "url": "https://x.com/0x00B1/status/2131492760255369600",
+    "date": "2026-12-11",
+    "title": "64 KiB demoscene piece written in ARM assembly",
+    "titleZh": "纯 ARM 汇编写成的 64KiB 迷你演示动画",
+    "category": "motion",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "gpt-6.3 astra is the first model that writes better assembly than me, e.g., one-shot 64KiB demo written entirely in ARM assembly for an M5.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg",
+    "duration": 38.4
   }
 ]
