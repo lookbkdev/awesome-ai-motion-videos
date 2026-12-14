@@ -7345,5 +7345,85 @@
     "text": "gpt-6.3 astra is the first model that writes better assembly than me, e.g., one-shot 64KiB demo written entirely in ARM assembly for an M5.",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg",
     "duration": 38.4
+  },
+  {
+    "id": "2131474253505573013",
+    "handle": "mattshumer_",
+    "name": "Matt Shumer",
+    "url": "https://x.com/mattshumer_/status/2131474253505573013",
+    "date": "2026-12-11",
+    "title": "Aftershock: a 3D destruction game built in one shot",
+    "titleZh": "Aftershock：一次生成的 3D 破坏类游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT-6.3 Astra one-shotted this jaw-dropping destruction game.\n\nIt's fucking unreal. Watch this video.\n\nYou have to try it: https://www.spawn.co/@mattshumer/aftershock",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
+    "duration": 56.7
+  },
+  {
+    "id": "2131498159230669288",
+    "handle": "Kuzoxbt",
+    "name": "Kuzo",
+    "url": "https://x.com/Kuzoxbt/status/2131498159230669288",
+    "date": "2026-12-11",
+    "title": "A sunny hillside village planned, lit and made playable in Unreal Engine",
+    "titleZh": "在虚幻引擎里规划、布光并做成可玩的山坡村庄",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "i keep rewatching this and it still does not feel real\n\nAstra 6.3 is not just writing code anymore. it plans the world, places every house, lights it, and then designs the game on top of it\n\na sunny hillside village in Unreal Engine with a bell tower, lanterns and grass moving in the wind. then a golden compass, a quest log, loot pop ups and a full hotbar, all wired up and working\n\ni gave it one paragraph and let it run in agent mode overnight. this is what was waiting for me in the morning",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131497902795026432/img/NB_Le-uG7qYqnPtq.jpg",
+    "duration": 40.9
+  },
+  {
+    "id": "2131771385957773449",
+    "handle": "MengTo",
+    "name": "Meng To",
+    "url": "https://x.com/MengTo/status/2131771385957773449",
+    "date": "2026-12-12",
+    "title": "Three.js scene with a mouse-reactive 3D character and black rain",
+    "titleZh": "Three.js 场景：随鼠标反应的 3D 角色与黑雨",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "Astra 6.3 is by far the best model I've used. It can do things that were impossible before and 3x faster.\n\nI made this three.js scene with a realistic 3d model that reacts to the mouse. Her fingers are animated, her eyes blink, and black rain falls on her and the UI.\n\nSite: https://threeui.com/cinder-flight\n\nI shared the 5 skills behind it on GitHub\nhttps://github.com/MengTo/Skills#cinder-flight-landing-page-skills",
+    "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2131771188062113792/pu/img/64E72xuDvnnljAWF.jpg",
+    "duration": 48
+  },
+  {
+    "id": "2131522912675156443",
+    "handle": "kimmonismus",
+    "name": "Chubby♨️",
+    "url": "https://x.com/kimmonismus/status/2131522912675156443",
+    "date": "2026-12-11",
+    "title": "GTA-style game with 35 Blender-scripted models, running on Three.js",
+    "titleZh": "GTA 风格游戏：35 个 Blender 脚本建模，Three.js 运行",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "First quick test with GPT-6.3 Astra. A GTA-style game, one prompt and one follow-up.\n\nAll 35 3D models were generated from scratch in Blender using Python. The game runs on Threejs.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg",
+    "duration": 120
+  },
+  {
+    "id": "2131612331314688254",
+    "handle": "cagyjan1",
+    "name": "cagy | youtube/cagyjan",
+    "url": "https://x.com/cagyjan1/status/2131612331314688254",
+    "date": "2026-12-12",
+    "title": "Cozy farming MMO with Blender-scripted models, running on Three.js",
+    "titleZh": "治愈系农场 MMO：Blender 脚本建模，Three.js 运行",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT 6.3 is insane! \n\nFirst quick test with GPT-6.3 Astra. An Axie Style cozy farming mmo, one prompt and one follow up.\n\nAll 3D models were generated from scratch in Blender using Python. The game runs on Threejs.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131612298812997632/img/mxpZpxseF6p9bVol.jpg",
+    "duration": 30.1
   }
 ]
