@@ -7425,5 +7425,133 @@
     "text": "GPT 6.3 is insane! \n\nFirst quick test with GPT-6.3 Astra. An Axie Style cozy farming mmo, one prompt and one follow up.\n\nAll 3D models were generated from scratch in Blender using Python. The game runs on Threejs.",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131612298812997632/img/mxpZpxseF6p9bVol.jpg",
     "duration": 30.1
+  },
+  {
+    "id": "2131676819099361417",
+    "handle": "Dimillian",
+    "name": "Thomas Ricouard",
+    "url": "https://x.com/Dimillian/status/2131676819099361417",
+    "date": "2026-12-12",
+    "title": "Afterlight: a browser-rendered swimming pool with global illumination",
+    "titleZh": "Afterlight：带全局光照的浏览器泳池场景",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial goal was to make it implement a cleanroom version of global illumination, but we went much further. Welcome to Afterlight! \n\nhttps://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg",
+    "duration": 30
+  },
+  {
+    "id": "2131546330287784256",
+    "handle": "TokenGremlin",
+    "name": "Token Gremlin",
+    "url": "https://x.com/TokenGremlin/status/2131546330287784256",
+    "date": "2026-12-12",
+    "title": "BLACK RAIN: storm-lashed zombie city, Blender-generated meshes in Three.js",
+    "titleZh": "BLACK RAIN：暴雨僵尸城市（Blender 脚本建模 + Three.js）",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "I'm speechless. GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota.\n\nA war-torn European city in the middle of a storm, burning vehicles, volumetric fog, real-time reflections, and zombie hordes with 19-bone procedurally animated skeletons.\n\nAstra wrote Python scripts to generate 80 original meshes in Blender, totaling 759,212 triangles. Zero external assets. Native audio created by the model itself.\n\nEven the thunder you hear is synthesized in real time. The whole thing runs in the browser using Three.js and weighs just 9.86 MB.\n\nHow the hell is this already possible? What did OpenAI do to reach this level so fast?\n\nLink to play below.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg",
+    "duration": 42.7
+  },
+  {
+    "id": "2131553197080576035",
+    "handle": "TokenGremlin",
+    "name": "Token Gremlin",
+    "url": "https://x.com/TokenGremlin/status/2131553197080576035",
+    "date": "2026-12-12",
+    "title": "Sunwind: a full 3D world in one HTML file under 15 MB",
+    "titleZh": "Sunwind：单个 HTML 文件（<15MB）里的完整 3D 世界",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT-6.3 Astra solved game development.\n\nI built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML file under 15 MB. No external assets.\n\nAt this point, the only limit is my creativity.\n\nLink to play below.",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg",
+    "duration": 50.9
+  },
+  {
+    "id": "2131561938668945746",
+    "handle": "akakuma0219",
+    "name": "あかくま屋",
+    "url": "https://x.com/akakuma0219/status/2131561938668945746",
+    "date": "2026-12-12",
+    "title": "Pirate ship cannon battle game in pure Three.js",
+    "titleZh": "纯 Three.js 海盗船炮战游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT 6.3 Astra\nこれはあかんやろ。。。\n海賊船で大砲で撃ち合うゲーム作ってって伝えたら20分で作ってきよった😅\nBlender等は使わずThree.jsのコードのみです。\n\nここから遊べます⬇️⬇️\nhttps://blacktide.ododo1981.chatgpt.site",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg",
+    "duration": 27
+  },
+  {
+    "id": "2131837319884013804",
+    "handle": "norio",
+    "name": "norio",
+    "url": "https://x.com/norio/status/2131837319884013804",
+    "date": "2026-12-12",
+    "title": "Tokyo platform scene in Three.js, playable in the browser",
+    "titleZh": "Three.js 东京站台场景，浏览器可玩",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "実際にブラウザで動かせるようにしました。\nhttps://norio.github.io/tokyo-platform/\n\nあまり最適化できてないので、それなりのマシンスペックがいるかも。\n#threejs",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131836857478742016/img/A6WqJW8BttU97Gr4.jpg",
+    "duration": 47.5
+  },
+  {
+    "id": "2131832153688113499",
+    "handle": "mindblown_ai",
+    "name": "Mindblown 🤯",
+    "url": "https://x.com/mindblown_ai/status/2131832153688113499",
+    "date": "2026-12-12",
+    "title": "One-shot browser formula racing game in Three.js",
+    "titleZh": "Three.js 一次生成的浏览器方程式赛车游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT 6.3 Astra x threejs one-shotted this mindblowing formula game.\n\nNo Unreal. No Blender Cycles rendering. All in your browser\n\nPlay here https://formula.mindblown.ai/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg",
+    "duration": 66.7
+  },
+  {
+    "id": "2131870709098107222",
+    "handle": "earthtojake",
+    "name": "Jake Fitzgerald",
+    "url": "https://x.com/earthtojake/status/2131870709098107222",
+    "date": "2026-12-12",
+    "title": "Spider-Verse-style painterly Spider-Man swinging game",
+    "titleZh": "蜘蛛侠平行宇宙画风的摆荡游戏",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "Spiderman was my fav game as a kid, swinging through the streets of New York was so addictive\n\nI also love the 2.5D painterly animation style of the new \"Into the Spiderverse\" movies\n\nSo I asked Astra 6.3 to cook up a spiderman game in the style of those movies\n\nAnd it's awesome",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg",
+    "duration": 30
+  },
+  {
+    "id": "2132279413462974506",
+    "handle": "LexnLin",
+    "name": "Leon Lin",
+    "url": "https://x.com/LexnLin/status/2132279413462974506",
+    "date": "2026-12-14",
+    "title": "Browser driving game built over 48 hours of Astra sessions",
+    "titleZh": "浏览器驾驶游戏（Astra 持续 48 小时打磨）",
+    "category": "interactive",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "48 hours of GPT-Astra 6.3 Persistent\n\nthis is probably the best driving game I've ever seen running in a browser\n\nhttps://strada-passo-sera.lexn8.chatgpt.site/",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132242737642532864/img/OejPgoKIwyfmk3bb.jpg",
+    "duration": 40
   }
 ]
