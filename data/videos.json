@@ -7553,5 +7553,21 @@
     "text": "48 hours of GPT-Astra 6.3 Persistent\n\nthis is probably the best driving game I've ever seen running in a browser\n\nhttps://strada-passo-sera.lexn8.chatgpt.site/",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132242737642532864/img/OejPgoKIwyfmk3bb.jpg",
     "duration": 40
+  },
+  {
+    "id": "2131590027503436112",
+    "handle": "op7418",
+    "name": "歸藏(guizang.ai)",
+    "url": "https://x.com/op7418/status/2131590027503436112",
+    "date": "2026-12-12",
+    "title": "Interactive Chinese-style dreamcore 3D scene in pure code",
+    "titleZh": "纯代码生成的可交互中式梦核 3D 场景",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景\n\n每个元素都可以交互，已震惊瘫坐\n\nhttps://guizang-isle.op7418.chatgpt.site",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg",
+    "duration": 38
   }
 ]
