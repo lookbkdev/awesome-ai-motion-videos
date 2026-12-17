@@ -7569,5 +7569,54 @@
     "text": "GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景\n\n每个元素都可以交互，已震惊瘫坐\n\nhttps://guizang-isle.op7418.chatgpt.site",
     "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg",
     "duration": 38
+  },
+  {
+    "id": "2131470229683548483",
+    "handle": "sharifshameem",
+    "name": "Sharif Shameem",
+    "url": "https://x.com/sharifshameem/status/2131470229683548483",
+    "date": "2026-12-11",
+    "title": "Sutro Baths rebuilt in Blender from historic plans",
+    "titleZh": "按历史图纸在 Blender 中复原的萨特罗浴场",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "6.3 Astra recreated the original Sutro Baths in Blender.\n\nThe bathhouse was destroyed in a fire in 1966 so there's almost no footage of it. But Astra found historic building plans and hundreds of old photos to create this historically accurate scene:",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+    "duration": 60
+  },
+  {
+    "id": "2132810431215325571",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2132810431215325571",
+    "date": "2026-12-15",
+    "title": "Japanese dojo construction cinematic in three.js with custom shaders",
+    "titleZh": "three.js 与自定义着色器构建的日式道场施工影片",
+    "category": "3d",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "text": "GPT-6.3 Astra: Japanese Dojo Construction\n\ngave it the task at xhigh reasoning and it built the entire scene from scratch using three.js and custom shaders.\n\n- 1h 40m with just two prompts\n- 9,295 lines of code\n\neverything you see was made by the model itself. you can even pause the cinematic and explore the world freely.\n\nAstra is just too cracked at 3D. i just wish the usage limits on Plus were better, but what do you all think?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132809926737059840/img/3A5gWeFZkuN3XTnS.jpg",
+    "duration": 105.2
+  },
+  {
+    "id": "2132514452381851947",
+    "handle": "marcthecreatorr",
+    "name": "Marcel",
+    "url": "https://x.com/marcthecreatorr/status/2132514452381851947",
+    "date": "2026-12-14",
+    "title": "Same three.js scene built by DeepSeek V4.1 Flash and Opus 5.5",
+    "titleZh": "DeepSeek V4.1 Flash 与 Opus 5.5 用 three.js 同题对比",
+    "category": "comparison",
+    "models": [
+      "DeepSeek V4.1 Flash",
+      "Opus 5.5"
+    ],
+    "text": "Deepseek V4.1 Flash 1217 vs Opus 5.5 \n\nboth models were given the same prompt to build this in three.js using their highest available reasoning effort.\n\n- Opus 5.5: max reasoning ~1hr 35 mins and cost $16 \n- Deepseek: max reasoning ~ 1hr 19 mins and cost $1.50 \n\nconsidering how close both outputs are, the cost difference is getting really hard to ignore.\n\nwhich models wins here?",
+    "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132513984024641537/img/QQ1R8DgHoygg50Nr.jpg",
+    "duration": 43.3
   }
 ]
